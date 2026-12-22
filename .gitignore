@@ -1,0 +1,147 @@
+## OpenTDC — SMACD 2027
+## Mixed-Signal ASIC Project
+## Technology: IHP SG13G2
+
+# Operating system
+.DS_Store
+Thumbs.db
+Desktop.ini
+.Trash-*
+
+# IDE and editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.bak
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.coverage
+.coverage.*
+htmlcov/
+
+# Local credentials and machine-specific settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_ed25519
+id_rsa
+local_config.yaml
+local_config.json
+
+# Local tool and PDK installations
+/tools/
+/pdk/
+/pdks/
+/IIC-OSIC-TOOLS/
+
+# Compiled software and simulation binaries
+*.o
+*.a
+*.so
+*.out
+*.exe
+*.vvp
+obj_dir/
+sim_build/
+work/
+worklib/
+transcript
+vsim.wlf
+
+# RTL and gate-level simulation waveforms
+*.vcd
+*.fst
+*.lxt
+*.lxt2
+*.wlf
+*.vpd
+*.fsdb
+
+# Cocotb and regression outputs
+results.xml
+coverage.xml
+coverage.dat
+test-results/
+regression_runs/
+
+# Analog simulation outputs
+*.raw
+*.rawspice
+*.psf
+*.psfbin
+*.tr0
+*.ac0
+*.sw0
+*.mt0
+*.sim
+*.nodes
+
+# Xschem temporary files
+.xschem/
+*.sch~
+*.sym~
+*.sch.bak
+*.sym.bak
+
+# Magic extraction intermediates
+*.ext
+*.res.ext
+
+# Digital physical implementation
+runs/
+run_*/
+build/
+_build/
+tmp/
+temp/
+scratch/
+
+# Generated implementation databases
+*.odb
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.lock.tmp
+core
+core.[0-9]*
+
+# Large generated datasets
+/results/raw/
+/results/temporary/
+/results/cache/
+/results/monte_carlo_raw/
+
+# Generated physical verification reports
+**/verification/drc/
+**/verification/lvs/
+
+## Project policy
+#
+# Do not globally ignore:
+#   .sv, .v, .vh, .svh
+#   .py, .sh, .tcl
+#   .sch, .sym, .spice, .cir
+#   .gds, .mag, .maglef, .oas
+#   .lef, .def, .lib, .sdc
+#   .spef, .sdf, .cdl
+#   .csv, .json, .yaml
+#   .png, .svg, .pdf, .md
+#
+# These may contain important design sources,
+# characterization results, or release artifacts.
+# Review generated files before committing them.
