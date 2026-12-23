@@ -117,7 +117,6 @@ scratch/
 *.tmp
 *.temp
 *.lock.tmp
-core
 core.[0-9]*
 
 # Large generated datasets
