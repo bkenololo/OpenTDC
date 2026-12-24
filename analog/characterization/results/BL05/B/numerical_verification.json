@@ -1,0 +1,96 @@
+{
+  "comparison": "0.125 ps versus 0.0625 ps",
+  "metrics": [
+    "period_ps",
+    "frequency_GHz",
+    "mean_bin_ps",
+    "total_power_uW"
+  ],
+  "checks": [
+    {
+      "supply_V": 1.08,
+      "configuration": "RO_A",
+      "relative_differences_pct": {
+        "period_ps": 0.00116198176677515,
+        "frequency_GHz": 0.0011619952689440297,
+        "mean_bin_ps": 0.0011619817667641369,
+        "total_power_uW": 0.0049648085124071005
+      },
+      "maximum_relative_difference_pct": 0.0049648085124071005,
+      "phase_sequence_identical": true,
+      "tolerance_pct": 0.1,
+      "status": "PASS"
+    },
+    {
+      "supply_V": 1.08,
+      "configuration": "RO_B",
+      "relative_differences_pct": {
+        "period_ps": 0.00014381896334685382,
+        "frequency_GHz": 0.00014381875651089704,
+        "mean_bin_ps": 0.00014381896334685382,
+        "total_power_uW": 2.779648660950739e-05
+      },
+      "maximum_relative_difference_pct": 0.00014381896334685382,
+      "phase_sequence_identical": true,
+      "tolerance_pct": 0.1,
+      "status": "PASS"
+    },
+    {
+      "supply_V": 1.2,
+      "configuration": "RO_A",
+      "relative_differences_pct": {
+        "period_ps": 0.0005360423141982601,
+        "frequency_GHz": 0.0005360394407897914,
+        "mean_bin_ps": 0.0005360423142004505,
+        "total_power_uW": 0.0015350747587088
+      },
+      "maximum_relative_difference_pct": 0.0015350747587088,
+      "phase_sequence_identical": true,
+      "tolerance_pct": 0.1,
+      "status": "PASS"
+    },
+    {
+      "supply_V": 1.2,
+      "configuration": "RO_B",
+      "relative_differences_pct": {
+        "period_ps": 0.0005401384109720863,
+        "frequency_GHz": 0.0005401413284833522,
+        "mean_bin_ps": 0.0005401384109644115,
+        "total_power_uW": 0.001045459951638316
+      },
+      "maximum_relative_difference_pct": 0.001045459951638316,
+      "phase_sequence_identical": true,
+      "tolerance_pct": 0.1,
+      "status": "PASS"
+    },
+    {
+      "supply_V": 1.32,
+      "configuration": "RO_A",
+      "relative_differences_pct": {
+        "period_ps": 0.0004605077178459384,
+        "frequency_GHz": 0.00046050559718899416,
+        "mean_bin_ps": 0.0004605077178522574,
+        "total_power_uW": 0.0024859084885705852
+      },
+      "maximum_relative_difference_pct": 0.0024859084885705852,
+      "phase_sequence_identical": true,
+      "tolerance_pct": 0.1,
+      "status": "PASS"
+    },
+    {
+      "supply_V": 1.32,
+      "configuration": "RO_B",
+      "relative_differences_pct": {
+        "period_ps": 0.00144685480188313,
+        "frequency_GHz": 0.0014468338682874027,
+        "mean_bin_ps": 0.0014468548018816572,
+        "total_power_uW": 0.0004033283803419532
+      },
+      "maximum_relative_difference_pct": 0.00144685480188313,
+      "phase_sequence_identical": true,
+      "tolerance_pct": 0.1,
+      "status": "PASS"
+    }
+  ],
+  "status": "PASS"
+}

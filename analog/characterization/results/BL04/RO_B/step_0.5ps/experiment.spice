@@ -1,0 +1,114 @@
+BL04 RO_B
+.lib /foss/pdks/ihp-sg13g2/libs.tech/ngspice/models/cornerMOSlv.lib mos_tt
+.temp 27
+
+VRO vddr 0 1.2
+
+
+XNR0 q0 q8 0 0 sg13_lv_nmos
++ w=0.35u l=0.34u ng=1 m=1
+XPR0 q0 q8 vddr vddr sg13_lv_pmos
++ w=0.35u l=0.28u ng=1 m=1
+
+XNR1 q1 q0 0 0 sg13_lv_nmos
++ w=0.35u l=0.34u ng=1 m=1
+XPR1 q1 q0 vddr vddr sg13_lv_pmos
++ w=0.35u l=0.28u ng=1 m=1
+
+XNR2 q2 q1 0 0 sg13_lv_nmos
++ w=0.35u l=0.34u ng=1 m=1
+XPR2 q2 q1 vddr vddr sg13_lv_pmos
++ w=0.35u l=0.28u ng=1 m=1
+
+XNR3 q3 q2 0 0 sg13_lv_nmos
++ w=0.35u l=0.34u ng=1 m=1
+XPR3 q3 q2 vddr vddr sg13_lv_pmos
++ w=0.35u l=0.28u ng=1 m=1
+
+XNR4 q4 q3 0 0 sg13_lv_nmos
++ w=0.35u l=0.34u ng=1 m=1
+XPR4 q4 q3 vddr vddr sg13_lv_pmos
++ w=0.35u l=0.28u ng=1 m=1
+
+XNR5 q5 q4 0 0 sg13_lv_nmos
++ w=0.35u l=0.34u ng=1 m=1
+XPR5 q5 q4 vddr vddr sg13_lv_pmos
++ w=0.35u l=0.28u ng=1 m=1
+
+XNR6 q6 q5 0 0 sg13_lv_nmos
++ w=0.35u l=0.34u ng=1 m=1
+XPR6 q6 q5 vddr vddr sg13_lv_pmos
++ w=0.35u l=0.28u ng=1 m=1
+
+XNR7 q7 q6 0 0 sg13_lv_nmos
++ w=0.35u l=0.34u ng=1 m=1
+XPR7 q7 q6 vddr vddr sg13_lv_pmos
++ w=0.35u l=0.28u ng=1 m=1
+
+XNR8 q8 q7 0 0 sg13_lv_nmos
++ w=0.35u l=0.34u ng=1 m=1
+XPR8 q8 q7 vddr vddr sg13_lv_pmos
++ w=0.35u l=0.28u ng=1 m=1
+
+VBUF vddb 0 1.2
+
+XNB0 b0 q0 0 0 sg13_lv_nmos
++ w=0.35u l=0.34u ng=1 m=1
+XPB0 b0 q0 vddb vddb sg13_lv_pmos
++ w=0.35u l=0.28u ng=1 m=1
+
+XNB1 b1 q1 0 0 sg13_lv_nmos
++ w=0.35u l=0.34u ng=1 m=1
+XPB1 b1 q1 vddb vddb sg13_lv_pmos
++ w=0.35u l=0.28u ng=1 m=1
+
+XNB2 b2 q2 0 0 sg13_lv_nmos
++ w=0.35u l=0.34u ng=1 m=1
+XPB2 b2 q2 vddb vddb sg13_lv_pmos
++ w=0.35u l=0.28u ng=1 m=1
+
+XNB3 b3 q3 0 0 sg13_lv_nmos
++ w=0.35u l=0.34u ng=1 m=1
+XPB3 b3 q3 vddb vddb sg13_lv_pmos
++ w=0.35u l=0.28u ng=1 m=1
+
+XNB4 b4 q4 0 0 sg13_lv_nmos
++ w=0.35u l=0.34u ng=1 m=1
+XPB4 b4 q4 vddb vddb sg13_lv_pmos
++ w=0.35u l=0.28u ng=1 m=1
+
+XNB5 b5 q5 0 0 sg13_lv_nmos
++ w=0.35u l=0.34u ng=1 m=1
+XPB5 b5 q5 vddb vddb sg13_lv_pmos
++ w=0.35u l=0.28u ng=1 m=1
+
+XNB6 b6 q6 0 0 sg13_lv_nmos
++ w=0.35u l=0.34u ng=1 m=1
+XPB6 b6 q6 vddb vddb sg13_lv_pmos
++ w=0.35u l=0.28u ng=1 m=1
+
+XNB7 b7 q7 0 0 sg13_lv_nmos
++ w=0.35u l=0.34u ng=1 m=1
+XPB7 b7 q7 vddb vddb sg13_lv_pmos
++ w=0.35u l=0.28u ng=1 m=1
+
+XNB8 b8 q8 0 0 sg13_lv_nmos
++ w=0.35u l=0.34u ng=1 m=1
+XPB8 b8 q8 vddb vddb sg13_lv_pmos
++ w=0.35u l=0.28u ng=1 m=1
+
+
+.ic v(q0)=1.2 v(q1)=0 v(q2)=1.2 v(q3)=0 v(q4)=1.2 v(q5)=0 v(q6)=1.2 v(q7)=0 v(q8)=1.2
+
+.control
+set wr_vecnames
+set wr_singlescale
+set numdgt=15
+
+tran 0.5p 45n 0 0.5p uic
+
+wrdata results/BL04/RO_B/step_0.5ps/waveform.dat v(q0) v(q1) v(q2) v(q3) v(q4) v(q5) v(q6) v(q7) v(q8) v(b0) v(b1) v(b2) v(b3) v(b4) v(b5) v(b6) v(b7) v(b8) i(VRO) i(VBUF)
+
+quit
+.endc
+.end

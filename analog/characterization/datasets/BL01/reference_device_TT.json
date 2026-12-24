@@ -1,0 +1,331 @@
+{
+  "schema_version": 1,
+  "dataset": "BL01_reference_device_TT",
+  "status": "PRELIMINARY_DEVICE_CHARACTERIZATION",
+  "conditions": {
+    "process": "TT",
+    "temperature_C": 27,
+    "supply_V": 1.2,
+    "nmos_width_um": 0.35,
+    "nmos_length_um": 0.34,
+    "pmos_width_um": 0.35,
+    "pmos_length_um": 0.28
+  },
+  "drive_current": {
+    "voltage_step_mV": 2.5,
+    "rn_eff_ohm": 6317.844148834026,
+    "rp_eff_ohm": 17295.077381072835,
+    "rp_rn_ratio": 2.7374966798230824,
+    "fall_delay_ps_per_fF": 6.317844148834026,
+    "rise_delay_ps_per_fF": 17.295077381072836
+  },
+  "gate_admittance": [
+    {
+      "case": "LOW",
+      "gate_bias_V": 0.0,
+      "drain_bias_V": 1.2,
+      "frequency_points": 41,
+      "cgg_1MHz_fF": 1.792639952013662,
+      "cgg_1GHz_fF": 1.7926398641341872,
+      "cgg_10GHz_fF": 1.7926311641802473,
+      "max_dispersion_pct": 0.0004902174251414453,
+      "g_1GHz_S": 1.854826802566434e-09,
+      "b_1GHz_S": 1.126348845539235e-05,
+      "g_over_b_1GHz": 0.00016467605128839486
+    },
+    {
+      "case": "HIGH",
+      "gate_bias_V": 1.2,
+      "drain_bias_V": 0.0,
+      "frequency_points": 41,
+      "cgg_1MHz_fF": 2.13515295217991,
+      "cgg_1GHz_fF": 2.135150782001056,
+      "cgg_10GHz_fF": 2.13493596212927,
+      "max_dispersion_pct": 0.010162740351625855,
+      "g_1GHz_S": 1.233326605253049e-08,
+      "b_1GHz_S": 1.341554802208206e-05,
+      "g_over_b_1GHz": 0.0009193262945524008
+    },
+    {
+      "case": "MID",
+      "gate_bias_V": 0.6,
+      "drain_bias_V": 0.6,
+      "frequency_points": 41,
+      "cgg_1MHz_fF": 2.1228642548684387,
+      "cgg_1GHz_fF": 2.1228634343389,
+      "cgg_10GHz_fF": 2.122782207358791,
+      "max_dispersion_pct": 0.003864943764530533,
+      "g_1GHz_S": 6.499738572016134e-09,
+      "b_1GHz_S": 1.3338344339787e-05,
+      "g_over_b_1GHz": 0.0004872972541747957
+    },
+    {
+      "case": "MID_OUT_LOW",
+      "gate_bias_V": 0.6,
+      "drain_bias_V": 0.0,
+      "frequency_points": 41,
+      "cgg_1MHz_fF": 2.4247986957770027,
+      "cgg_1GHz_fF": 2.424797023785541,
+      "cgg_10GHz_fF": 2.424631514598841,
+      "max_dispersion_pct": 0.006894641540876268,
+      "g_1GHz_S": 1.028713630252254e-08,
+      "b_1GHz_S": 1.523544903274213e-05,
+      "g_over_b_1GHz": 0.0006752105750486715
+    },
+    {
+      "case": "MID_OUT_HIGH",
+      "gate_bias_V": 0.6,
+      "drain_bias_V": 1.2,
+      "frequency_points": 41,
+      "cgg_1MHz_fF": 2.303862971386732,
+      "cgg_1GHz_fF": 2.3038622434799247,
+      "cgg_10GHz_fF": 2.303790185138762,
+      "max_dispersion_pct": 0.0031593132436242136,
+      "g_1GHz_S": 6.159574867520279e-09,
+      "b_1GHz_S": 1.447559339799889e-05,
+      "g_over_b_1GHz": 0.0004255144986575666
+    }
+  ],
+  "large_signal_gate_charge": {
+    "B01_FIXED_LOW": {
+      "case": "B01_FIXED_LOW",
+      "max_timestep_ps": 0.25,
+      "points": 2820,
+      "drain_start_V": 0.0,
+      "drain_end_V": 0.0,
+      "rise_charge_fC": 2.4984403712846808,
+      "fall_charge_fC": -2.498897791814355,
+      "rise_raw_charge_fC": 2.4984547944905398,
+      "fall_raw_charge_fC": -2.4988975955652144,
+      "rise_ceff_fF": 2.082033642737234,
+      "fall_ceff_fF": 2.0824148265119624,
+      "charge_closure_pct": 0.018304891507463988,
+      "peak_abs_dc_gate_current_A": 6.742744269696179e-11
+    },
+    "B02_FIXED_HIGH": {
+      "case": "B02_FIXED_HIGH",
+      "max_timestep_ps": 0.25,
+      "points": 2820,
+      "drain_start_V": 1.2,
+      "drain_end_V": 1.2,
+      "rise_charge_fC": 2.4067219081392444,
+      "fall_charge_fC": -2.407910101317773,
+      "rise_raw_charge_fC": 2.4067276590219597,
+      "fall_raw_charge_fC": -2.4079115309520094,
+      "rise_ceff_fF": 2.005601590116037,
+      "fall_ceff_fF": 2.0065917510981444,
+      "charge_closure_pct": 0.04934541276596847,
+      "peak_abs_dc_gate_current_A": 2.752950516014033e-11
+    },
+    "B03_OPPOSING": {
+      "case": "B03_OPPOSING",
+      "max_timestep_ps": 0.25,
+      "points": 2820,
+      "drain_start_V": 1.2,
+      "drain_end_V": 0.0,
+      "rise_charge_fC": 3.132873599879318,
+      "fall_charge_fC": -3.1340927092655475,
+      "rise_raw_charge_fC": 3.132887696824868,
+      "fall_raw_charge_fC": -3.1340937733284857,
+      "rise_ceff_fF": 2.610727999899432,
+      "fall_ceff_fF": 2.6117439243879566,
+      "charge_closure_pct": 0.03889831920496797,
+      "peak_abs_dc_gate_current_A": 6.743196329071397e-11
+    }
+  },
+  "output_admittance": [
+    {
+      "case": "LOW",
+      "gate_bias_V": 0.0,
+      "drain_bias_V": 1.2,
+      "frequency_points": 41,
+      "cout_1MHz_fF": 0.9568595153788861,
+      "cout_1GHz_fF": 0.9568595052051748,
+      "cout_10GHz_fF": 0.956858498020153,
+      "max_dispersion_pct": 0.00010632268549546241,
+      "gout_1MHz_S": 9.840678055918885e-05,
+      "gout_1GHz_S": 9.840704072631008e-05,
+      "gout_10GHz_S": 9.843279707488588e-05,
+      "bout_1GHz_S": 6.012125584140294e-06,
+      "parallel_resistance_1GHz_ohm": 10161.874522588303,
+      "g_over_b_1GHz": 16.368094669529732,
+      "negative_capacitance_points": 0,
+      "negative_conductance_points": 0
+    },
+    {
+      "case": "HIGH",
+      "gate_bias_V": 1.2,
+      "drain_bias_V": 0.0,
+      "frequency_points": 41,
+      "cout_1MHz_fF": 1.067903566773474,
+      "cout_1GHz_fF": 1.067903032823404,
+      "cout_10GHz_fF": 1.0678501786155221,
+      "max_dispersion_pct": 0.004999342601051635,
+      "gout_1MHz_S": 0.0002769270412267407,
+      "gout_1GHz_S": 0.0002769299823528496,
+      "gout_10GHz_S": 0.0002772211161802344,
+      "bout_1GHz_S": 6.709832645328547e-06,
+      "parallel_resistance_1GHz_ohm": 3611.02106569975,
+      "g_over_b_1GHz": 41.272263704766324,
+      "negative_capacitance_points": 0,
+      "negative_conductance_points": 0
+    },
+    {
+      "case": "MID",
+      "gate_bias_V": 0.6,
+      "drain_bias_V": 0.6,
+      "frequency_points": 41,
+      "cout_1MHz_fF": 0.646994731134513,
+      "cout_1GHz_fF": 0.6469946649382435,
+      "cout_10GHz_fF": 0.6469881119469028,
+      "max_dispersion_pct": 0.0010230666946416701,
+      "gout_1MHz_S": 4.074139950208561e-06,
+      "gout_1GHz_S": 4.074661241365825e-06,
+      "gout_10GHz_S": 4.126265724264108e-06,
+      "bout_1GHz_S": 4.065187372563559e-06,
+      "parallel_resistance_1GHz_ohm": 245419.17493607407,
+      "g_over_b_1GHz": 1.0023304876095518,
+      "negative_capacitance_points": 0,
+      "negative_conductance_points": 0
+    },
+    {
+      "case": "MID_OUT_LOW",
+      "gate_bias_V": 0.6,
+      "drain_bias_V": 0.0,
+      "frequency_points": 41,
+      "cout_1MHz_fF": 1.028129260048892,
+      "cout_1GHz_fF": 1.028128856356055,
+      "cout_10GHz_fF": 1.028088895107027,
+      "max_dispersion_pct": 0.003926057105213178,
+      "gout_1MHz_S": 8.865235958282152e-05,
+      "gout_1GHz_S": 8.865479650379401e-05,
+      "gout_10GHz_S": 8.8896025632764e-05,
+      "bout_1GHz_S": 6.459924124143731e-06,
+      "parallel_resistance_1GHz_ohm": 11279.705548218191,
+      "g_over_b_1GHz": 13.723813902465192,
+      "negative_capacitance_points": 0,
+      "negative_conductance_points": 0
+    },
+    {
+      "case": "MID_OUT_HIGH",
+      "gate_bias_V": 0.6,
+      "drain_bias_V": 1.2,
+      "frequency_points": 41,
+      "cout_1MHz_fF": 0.9405188590098216,
+      "cout_1GHz_fF": 0.9405188057984655,
+      "cout_10GHz_fF": 0.9405135381946346,
+      "max_dispersion_pct": 0.0005657318974548344,
+      "gout_1MHz_S": 2.846416957430768e-05,
+      "gout_1GHz_S": 2.846467942724714e-05,
+      "gout_10GHz_S": 2.851515233432449e-05,
+      "bout_1GHz_S": 5.90945394171902e-06,
+      "parallel_resistance_1GHz_ohm": 35131.258110807095,
+      "g_over_b_1GHz": 4.816803668828826,
+      "negative_capacitance_points": 0,
+      "negative_conductance_points": 0
+    }
+  ],
+  "analytical_reference": {
+    "mean_delay_ps_per_fF": 11.80646076495343,
+    "planning_target_bin_ps": 50,
+    "target_effective_cap_fF": 4.23496939475894,
+    "opposing_gate_ceff_mean_fF": 2.6112359621436942,
+    "scenarios": [
+      {
+        "identical_reference_loads": 1,
+        "assumed_cap_min_fF": 3.2582306270819377,
+        "assumed_cap_max_fF": 3.679138994967098,
+        "estimated_mean_bin_min_ps": 38.46817206181251,
+        "estimated_mean_bin_max_ps": 43.43761019288924,
+        "estimated_period_min_ps": 692.4270971126252,
+        "estimated_period_max_ps": 781.8769834720063,
+        "estimated_frequency_min_GHz": 1.2789735740261796,
+        "estimated_frequency_max_GHz": 1.444195358861508
+      },
+      {
+        "identical_reference_loads": 2,
+        "assumed_cap_min_fF": 5.869466589225632,
+        "assumed_cap_max_fF": 6.290374957110792,
+        "estimated_mean_bin_min_ps": 69.29762699689745,
+        "estimated_mean_bin_max_ps": 74.26706512797418,
+        "estimated_period_min_ps": 1247.357285944154,
+        "estimated_period_max_ps": 1336.8071723035353,
+        "estimated_frequency_min_GHz": 0.7480510433504318,
+        "estimated_frequency_max_GHz": 0.8016949203476024
+      }
+    ]
+  },
+  "numerical_verification": {
+    "drive_convergence_max_pct": 0.0026188617019547887,
+    "charge_checks": [
+      {
+        "case": "B01_FIXED_LOW",
+        "relative_differences_pct": {
+          "rise_charge_fC": 0.0021803081988174284,
+          "fall_charge_fC": 0.0036658081271487546,
+          "rise_ceff_fF": 0.0021803081988209833,
+          "fall_ceff_fF": 0.0036658081271487546
+        },
+        "max_difference_pct": 0.0036658081271487546,
+        "fine_charge_closure_pct": 0.018304891507463988,
+        "status": "PASS"
+      },
+      {
+        "case": "B02_FIXED_HIGH",
+        "relative_differences_pct": {
+          "rise_charge_fC": 0.000305775819606144,
+          "fall_charge_fC": 0.006504978637505298,
+          "rise_ceff_fF": 0.00030577581962090564,
+          "fall_ceff_fF": 0.006504978637512675
+        },
+        "max_difference_pct": 0.006504978637512675,
+        "fine_charge_closure_pct": 0.04934541276596847,
+        "status": "PASS"
+      },
+      {
+        "case": "B03_OPPOSING",
+        "relative_differences_pct": {
+          "rise_charge_fC": 0.0030770971067041555,
+          "fall_charge_fC": 0.021859125220722524,
+          "rise_ceff_fF": 0.0030770971067268353,
+          "fall_ceff_fF": 0.02185912522073669
+        },
+        "max_difference_pct": 0.02185912522073669,
+        "fine_charge_closure_pct": 0.03889831920496797,
+        "status": "PASS"
+      }
+    ]
+  },
+  "limitations": [
+    "TT only; no PVT envelope established.",
+    "Reference geometry, not final sizing.",
+    "Gate charge uses prescribed trajectories.",
+    "Output capacitance is small-signal.",
+    "Analytical scenarios are not physical bounds.",
+    "No interconnect or extracted layout parasitics.",
+    "No self-consistent RO validation.",
+    "Not suitable as a final calibration dataset."
+  ],
+  "provenance": {
+    "E01": {
+      "path": "results/BL01/E01/summary.json",
+      "sha256": "f2bd7abec08a45e53c81c5cb3698f018e01dd296d58ca0e1e6c933e0f43af23c"
+    },
+    "E01_convergence": {
+      "path": "results/BL01/E01/convergence/convergence_summary.json",
+      "sha256": "a99941e2598ac7cdcaedc3c08d9cb90b9331b99a45226651c89fb81d5472b36c"
+    },
+    "E02_A": {
+      "path": "results/BL01/E02/A/bias/summary.json",
+      "sha256": "6eea85de0f5c0193c4fd35fe3bae3ce1b189e8d5af16e54db9792cee517fba9d"
+    },
+    "E02_B": {
+      "path": "results/BL01/E02/B/summary.json",
+      "sha256": "d4278b3a094a2f7d6c2965f132941603d71a65f62c16413c927a0cf0c6c62dd7"
+    },
+    "E02_C": {
+      "path": "results/BL01/E02/C/summary.json",
+      "sha256": "2eff46f70b0b3e0504699fe5ea5519394ea72c62c8179658c73ae174524479b0"
+    }
+  }
+}

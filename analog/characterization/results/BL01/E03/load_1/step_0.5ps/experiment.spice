@@ -1,0 +1,31 @@
+BL01-E03 load 1
+.lib /foss/pdks/ihp-sg13g2/libs.tech/ngspice/models/cornerMOSlv.lib mos_tt
+.temp 27
+
+VSUP vdd 0 1.2
+VIN in 0 PULSE(0 1.2 1n 20p 20p 1n 4n)
+
+XN out in 0 0 sg13_lv_nmos
++ w=0.35u l=0.34u ng=1 m=1
+
+XP out in vdd vdd sg13_lv_pmos
++ w=0.35u l=0.28u ng=1 m=1
+
+CL out 0 2.61123596214369f
+
+.control
+set wr_vecnames
+set wr_singlescale
+set numdgt=15
+
+tran 0.5p 4n 0 0.5p
+
+let vin_v = v(in)
+let vout_v = v(out)
+let isupply_a = -i(VSUP)
+
+wrdata results/BL01/E03/load_1/step_0.5ps/waveform.dat vin_v vout_v isupply_a
+
+quit
+.endc
+.end

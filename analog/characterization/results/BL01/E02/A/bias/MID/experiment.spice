@@ -1,0 +1,43 @@
+BL01-E02A SG13G2 reference inverter gate admittance
+
+.lib /foss/pdks/ihp-sg13g2/libs.tech/ngspice/models/cornerMOSlv.lib mos_tt
+
+.temp 27
+
+VSUP vdd 0 1.2
+
+* Gate excitation and DC bias
+VG gate 0 DC 0.6 AC 1
+
+* Fixed drain bias
+VD out 0 DC 0.6 AC 0
+
+* Reference devices from BL01-E01
+XN out gate 0 0 sg13_lv_nmos
++ w=0.35u l=0.34u ng=1 m=1
+
+XP out gate vdd vdd sg13_lv_pmos
++ w=0.35u l=0.28u ng=1 m=1
+
+.control
+set wr_vecnames
+set wr_singlescale
+set numdgt=15
+
+ac dec 10 1Meg 10Gig
+
+* Source current is opposite to device input current.
+* AC excitation amplitude is 1 V.
+let yin = -i(VG)
+
+let gin_s = real(yin)
+let bin_s = imag(yin)
+
+let cgg_f = real(bin_s / (2 * pi * frequency))
+
+wrdata results/BL01/E02/A/bias/MID/gate_admittance.dat gin_s bin_s cgg_f
+
+quit
+.endc
+
+.end

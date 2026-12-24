@@ -1,0 +1,193 @@
+{
+  "experiment": "BL02_physical_loading",
+  "conditions": {
+    "process": "TT",
+    "temperature_C": 27,
+    "supply_V": 1.2,
+    "nmos_width_um": 0.35,
+    "nmos_length_um": 0.34,
+    "pmos_width_um": 0.35,
+    "pmos_length_um": 0.28
+  },
+  "input_transition_ps": 20,
+  "numerical_tolerance_pct": 0.1,
+  "numerical_status": "PASS",
+  "checks": [
+    {
+      "fanout": 1,
+      "relative_differences_pct": {
+        "tphl_ps": 0.002903746474214311,
+        "tplh_ps": 0.036922392692502144,
+        "fall_time_ps": 0.0014928160303463649,
+        "rise_time_ps": 0.02317524522216424
+      },
+      "max_difference_pct": 0.036922392692502144,
+      "status": "PASS"
+    },
+    {
+      "fanout": 2,
+      "relative_differences_pct": {
+        "tphl_ps": 0.002537714976320222,
+        "tplh_ps": 0.018402060907722756,
+        "fall_time_ps": 0.002724356647592501,
+        "rise_time_ps": 0.00998258078271166
+      },
+      "max_difference_pct": 0.018402060907722756,
+      "status": "PASS"
+    }
+  ],
+  "results": [
+    {
+      "fanout": 1,
+      "max_timestep_ps": 0.5,
+      "points": 8020,
+      "tphl_ps": 30.601210734557363,
+      "tplh_ps": 72.67225147064049,
+      "mean_delay_ps": 51.63673110259893,
+      "fall_time_ps": 40.95103557342053,
+      "rise_time_ps": 128.1130503617381,
+      "output_min_V": -0.285184869974918,
+      "output_max_V": 1.391963085855986,
+      "driver_energy_4ns_fJ": 5.754394314378902,
+      "receiver_energy_4ns_fJ": 1.3291638595889685,
+      "total_supply_energy_4ns_fJ": 7.08355817396787,
+      "ideal_cap_reference_fF": 2.6112359621436942,
+      "fall_delay_vs_ideal_cap_pct": -13.0098700550208,
+      "rise_delay_vs_ideal_cap_pct": -16.59967035065423,
+      "receivers": [
+        {
+          "receiver": 1,
+          "tphl_ps": 28.60324083501778,
+          "tplh_ps": 41.22638731414033,
+          "raw_falling_gate_charge_fC": -3.1330362360095094,
+          "raw_rising_gate_charge_fC": 3.1328362377683154,
+          "output_min_V": -0.2206203490863381,
+          "output_max_V": 1.338399473625316,
+          "supply_energy_4ns_fJ": 1.3291638595889685
+        }
+      ]
+    },
+    {
+      "fanout": 1,
+      "max_timestep_ps": 0.25,
+      "points": 16020,
+      "tphl_ps": 30.60209934193804,
+      "tplh_ps": 72.64542904005717,
+      "mean_delay_ps": 51.623764190997605,
+      "fall_time_ps": 40.95164690617024,
+      "rise_time_ps": 128.0833667274102,
+      "output_min_V": -0.2851959861586266,
+      "output_max_V": 1.39206052867097,
+      "driver_energy_4ns_fJ": 5.7526920250311155,
+      "receiver_energy_4ns_fJ": 1.3294108105102536,
+      "total_supply_energy_4ns_fJ": 7.082102835541369,
+      "ideal_cap_reference_fF": 2.6112359621436942,
+      "fall_delay_vs_ideal_cap_pct": -13.007344008839627,
+      "rise_delay_vs_ideal_cap_pct": -16.630452382411555,
+      "receivers": [
+        {
+          "receiver": 1,
+          "tphl_ps": 28.603039384836514,
+          "tplh_ps": 41.22711426293652,
+          "raw_falling_gate_charge_fC": -3.1330097172355234,
+          "raw_rising_gate_charge_fC": 3.1320439770269126,
+          "output_min_V": -0.2206404788551654,
+          "output_max_V": 1.338358280497107,
+          "supply_energy_4ns_fJ": 1.3294108105102536
+        }
+      ]
+    },
+    {
+      "fanout": 2,
+      "max_timestep_ps": 0.5,
+      "points": 8020,
+      "tphl_ps": 44.606347209144715,
+      "tplh_ps": 115.39547101856634,
+      "mean_delay_ps": 80.00090911385553,
+      "fall_time_ps": 90.41000801109854,
+      "rise_time_ps": 222.39908493832246,
+      "output_min_V": -0.1945947946006955,
+      "output_max_V": 1.320989165843429,
+      "driver_energy_4ns_fJ": 9.662983591247903,
+      "receiver_energy_4ns_fJ": 2.7964037146848946,
+      "total_supply_energy_4ns_fJ": 12.459387305932797,
+      "ideal_cap_reference_fF": 5.2224719242873885,
+      "fall_delay_vs_ideal_cap_pct": -14.17087202450552,
+      "rise_delay_vs_ideal_cap_pct": -14.186604227031573,
+      "receivers": [
+        {
+          "receiver": 1,
+          "tphl_ps": 27.80857644293023,
+          "tplh_ps": 49.36591181983704,
+          "raw_falling_gate_charge_fC": -3.132990095640339,
+          "raw_rising_gate_charge_fC": 3.132526671207962,
+          "output_min_V": -0.1257218858243447,
+          "output_max_V": 1.282196855819495,
+          "supply_energy_4ns_fJ": 1.3982018573425001
+        },
+        {
+          "receiver": 2,
+          "tphl_ps": 27.80857644293023,
+          "tplh_ps": 49.36591181983704,
+          "raw_falling_gate_charge_fC": -3.1329900956436134,
+          "raw_rising_gate_charge_fC": 3.1325266712101785,
+          "output_min_V": -0.1257218858243462,
+          "output_max_V": 1.282196855819496,
+          "supply_energy_4ns_fJ": 1.3982018573423944
+        }
+      ]
+    },
+    {
+      "fanout": 2,
+      "max_timestep_ps": 0.25,
+      "points": 16020,
+      "tphl_ps": 44.607479219825436,
+      "tplh_ps": 115.37423978069008,
+      "mean_delay_ps": 79.99085950025776,
+      "fall_time_ps": 90.41247116926709,
+      "rise_time_ps": 222.37688598603683,
+      "output_min_V": -0.1946124810815245,
+      "output_max_V": 1.321034167402946,
+      "driver_energy_4ns_fJ": 9.661399899990124,
+      "receiver_energy_4ns_fJ": 2.796592580498414,
+      "total_supply_energy_4ns_fJ": 12.457992480488539,
+      "ideal_cap_reference_fF": 5.2224719242873885,
+      "fall_delay_vs_ideal_cap_pct": -14.168693870595494,
+      "rise_delay_vs_ideal_cap_pct": -14.20239275497417,
+      "receivers": [
+        {
+          "receiver": 1,
+          "tphl_ps": 27.80917361832825,
+          "tplh_ps": 49.36664921308569,
+          "raw_falling_gate_charge_fC": -3.1329642011790813,
+          "raw_rising_gate_charge_fC": 3.1321502715219416,
+          "output_min_V": -0.1257251780908495,
+          "output_max_V": 1.28219144392219,
+          "supply_energy_4ns_fJ": 1.3982962902492557
+        },
+        {
+          "receiver": 2,
+          "tphl_ps": 27.80917361832866,
+          "tplh_ps": 49.36664921308548,
+          "raw_falling_gate_charge_fC": -3.1329642011822316,
+          "raw_rising_gate_charge_fC": 3.132150271529981,
+          "output_min_V": -0.1257251780908429,
+          "output_max_V": 1.28219144392219,
+          "supply_energy_4ns_fJ": 1.3982962902491582
+        }
+      ]
+    }
+  ],
+  "provenance": {
+    "datasets/BL01/reference_device_TT.json": "b24bb1c058238f21cbfb0553e854cd41ab9b7f048708f2cb1c6e31215e5f0f27",
+    "results/BL01/E03/summary.json": "43d42f9c9a5b4b8f836a7f4a1ec916ac9cbf1d9f845ba4bfe8bf124d6ab198c2"
+  },
+  "limitations": [
+    "Reference geometry only.",
+    "Receiver outputs externally unloaded.",
+    "Not a closed ring oscillator.",
+    "Raw gate charge includes conductive current.",
+    "Numerical acceptance applies to driver timing.",
+    "Voltage reliability limits not yet assessed."
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "status": "TARGET_NOT_CHARACTERIZED",
+  "mean_bin_ps": 50,
+  "interval_precision_rms_ps": 30,
+  "reference_stage_count": 9,
+  "reference_bins_per_period": 18,
+  "required_period_ps": 900,
+  "required_frequency_MHz": 1111.111111111111,
+  "final_architecture_selected": false,
+  "actual_capture_loading_characterized": false
+}

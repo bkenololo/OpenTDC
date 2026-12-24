@@ -1,0 +1,14 @@
+{
+  "dataset": "preliminary_v0.1",
+  "status": "PRELIMINARY_REFERENCE",
+  "files": {
+    "README.md": "799b25cf21af2d4571bb6eeee26cbfb6112cb0a7609eac5cdec52a668c0178eb",
+    "design_targets.json": "f43384e3beeed36c0ec5344816738e76417b74dcc9fc2cbb4ba1503ccfdcd82d",
+    "device_reference.json": "b24bb1c058238f21cbfb0553e854cd41ab9b7f048708f2cb1c6e31215e5f0f27",
+    "node_metrics.csv": "47e10c0297cc84b8b865c9c793363efd341f93de36ff9546ad1e80d500dcb3a2",
+    "operating_points.csv": "b23a50539028c86c50452de2fec7b9e01c11316a8b9881183856778185e524ff",
+    "phase_bins.csv": "c69ed75fa05f18381ed4cbba680485b3c790482985829d601f87b26aacd74d49",
+    "ro_characterization.json": "ee4125912c8e68920fd2a83e7423d89a275fd03ffba99188226c9d233eb5b29a",
+    "validation_report.json": "dbfb7bea744eb2d7bdf5f15cdd1129b4c65e9b15b9039dd6c7a725b1a61caa93"
+  }
+}

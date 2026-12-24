@@ -1,0 +1,47 @@
+BL01-E01-R01 SG13G2 reference drive-current characterization
+
+.lib /foss/pdks/ihp-sg13g2/libs.tech/ngspice/models/cornerMOSlv.lib mos_tt
+
+.temp 27
+
+* Reference supply
+VSUP vdd 0 1.2
+
+* Independent sweep variable
+VSWEEP sweep 0 0
+
+* NMOS bias and current sensing
+VGN gn 0 1.2
+EN nbias 0 sweep 0 1
+VSN nbias dn 0
+
+XN dn gn 0 0 sg13_lv_nmos
++ w=0.35u l=0.34u ng=1 m=1
+
+* PMOS bias and current sensing
+VGP gp 0 0
+EP pbias vdd sweep 0 -1
+VSP dp pbias 0
+
+XP dp gp vdd vdd sg13_lv_pmos
++ w=0.35u l=0.28u ng=1 m=1
+
+.control
+set wr_vecnames
+set wr_singlescale
+set numdgt=15
+
+dc VSWEEP 0 1.2 0.005
+
+let vds_v = v(sweep)
+let idn_a = i(VSN)
+let idp_a = i(VSP)
+
+wrdata results/BL01/E01/convergence/step_5mV/drive_current.dat vds_v idn_a idp_a
+
+
+
+quit
+.endc
+
+.end

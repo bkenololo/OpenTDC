@@ -1,0 +1,52 @@
+BL01-E01 SG13G2 reference drive-current characterization
+
+.lib /foss/pdks/ihp-sg13g2/libs.tech/ngspice/models/cornerMOSlv.lib mos_tt
+
+.temp 27
+
+.param VDD=1.2
+.param WN=0.35u
+.param LN=0.34u
+.param WP=0.35u
+.param LP=0.28u
+
+* Common reference supply
+VSUP vdd 0 {VDD}
+
+* Independent swept voltage
+VSWEEP sweep 0 0
+
+* NMOS: VGS=VDD, VDS=sweep
+VGN gn 0 {VDD}
+EN dn 0 sweep 0 1
+XN dn gn 0 0 sg13_lv_nmos
++ w={WN} l={LN} ng=1 m=1
+
+* PMOS: VSG=VDD, VSD=sweep
+VGP gp 0 0
+EP dp vdd sweep 0 -1
+XP dp gp vdd vdd sg13_lv_pmos
++ w={WP} l={LP} ng=1 m=1
+
+.control
+set wr_vecnames
+set wr_singlescale
+
+dc VSWEEP 0 1.2 0.01
+
+let vds_v = v(sweep)
+let idn_a = -i(EN)
+let idp_a = i(EP)
+
+wrdata results/BL01/E01/drive_current.dat vds_v idn_a idp_a
+
+meas dc idn_half find idn_a at=0.6
+meas dc idp_half find idp_a at=0.6
+
+meas dc idn_full find idn_a at=1.2
+meas dc idp_full find idp_a at=1.2
+
+quit
+.endc
+
+.end

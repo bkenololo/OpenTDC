@@ -1,0 +1,39 @@
+{
+  "experiment": "BL01-E01",
+  "finest_step_mV": 2.5,
+  "tolerance_pct": 0.1,
+  "maximum_relative_difference_pct": 0.0026188617019547887,
+  "status": "PASS",
+  "results": [
+    {
+      "step_mV": 10.0,
+      "points": 121,
+      "rn_ohm": 6317.715901302281,
+      "rp_ohm": 17294.62444691498,
+      "rp_rn_ratio": 2.7374805573878387,
+      "rn_ohm_error_pct": 0.002029925536679901,
+      "rp_ohm_error_pct": 0.0026188617019547887,
+      "rp_rn_ratio_error_pct": 0.0005889481204696546
+    },
+    {
+      "step_mV": 5.0,
+      "points": 241,
+      "rn_ohm": 6317.818993463874,
+      "rp_ohm": 17294.988470143755,
+      "rp_rn_ratio": 2.7374935065465404,
+      "rn_ohm_error_pct": 0.00039816382866173156,
+      "rp_ohm_error_pct": 0.0005140822855031472,
+      "rp_rn_ratio_error_pct": 0.00011591891838144787
+    },
+    {
+      "step_mV": 2.5,
+      "points": 481,
+      "rn_ohm": 6317.844148834026,
+      "rp_ohm": 17295.077381072835,
+      "rp_rn_ratio": 2.7374966798230824,
+      "rn_ohm_error_pct": 0.0,
+      "rp_ohm_error_pct": 0.0,
+      "rp_rn_ratio_error_pct": 0.0
+    }
+  ]
+}
