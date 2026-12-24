@@ -1,0 +1,29 @@
+FREE-RUNNING RO CHARACTERIZATION
+Architecture ID: 1.1
+Stages:          9
+Stage delay:     50.00 ps
+Period:          900.00 ps
+Frequency:       1.1111 GHz
+Physical phases: 18
+
+STAGE COUNT SWEEP
+  Stages     Period (ps)      Freq (GHz)
+       3          300.00          3.3333
+       5          500.00          2.0000
+       7          700.00          1.4286
+       9          900.00          1.1111
+      11         1100.00          0.9091
+      13         1300.00          0.7692
+      15         1500.00          0.6667
+
+STAGE DELAY SWEEP
+  Delay (ps)     Period (ps)      Freq (GHz)
+       20.00          360.00          2.7778
+       30.00          540.00          1.8519
+       40.00          720.00          1.3889
+       50.00          900.00          1.1111
+       60.00         1080.00          0.9259
+       70.00         1260.00          0.7937
+       80.00         1440.00          0.6944
+       90.00         1620.00          0.6173
+      100.00         1800.00          0.5556
