@@ -1,0 +1,57 @@
+FREE-RUNNING RO CHARACTERIZATION
+Architecture ID: 1.1
+Stages:          9
+Stage delay:     50.00 ps
+Period:          900.00 ps
+Frequency:       1.1111 GHz
+Physical phases: 18
+
+STAGE COUNT SWEEP
+  Stages     Period (ps)      Freq (GHz)
+       3          300.00          3.3333
+       5          500.00          2.0000
+       7          700.00          1.4286
+       9          900.00          1.1111
+      11         1100.00          0.9091
+      13         1300.00          0.7692
+      15         1500.00          0.6667
+
+STAGE DELAY SWEEP
+  Delay (ps)     Period (ps)      Freq (GHz)
+       20.00          360.00          2.7778
+       30.00          540.00          1.8519
+       40.00          720.00          1.3889
+       50.00          900.00          1.1111
+       60.00         1080.00          0.9259
+       70.00         1260.00          0.7937
+       80.00         1440.00          0.6944
+       90.00         1620.00          0.6173
+      100.00         1800.00          0.5556
+
+PVT CHARACTERIZATION
+Specification-based ideal model with normalized PVT variation.
+PVT factors are preliminary timing sensitivity estimates.
+Case     Process   VDD (V)  Temp (C)     Scale   Delay (ps)   Period (ps)   Freq (GHz)
+PVT01    TT           1.20        27    1.0000        50.00        900.00       1.1111
+PVT02    SS           1.20        27    1.1477        57.38       1032.92       0.9681
+PVT03    FF           1.20        27    0.8723        43.61        785.03       1.2738
+PVT04    SF           1.20        27    0.9901        49.50        891.08       1.1222
+PVT05    FS           1.20        27    1.0103        50.51        909.26       1.0998
+PVT06    TT           1.08        27    1.1934        59.67       1074.02       0.9311
+PVT07    TT           1.32        27    0.8666        43.33        779.96       1.2821
+PVT08    TT           1.20       -20    0.9188        45.94        826.88       1.2094
+PVT09    TT           1.20        85    1.1006        55.03        990.57       1.0095
+PVT10    FF           1.32       -20    0.7005        35.02        630.41       1.5863
+PVT11    SS           1.08        85    1.5146        75.73       1363.14       0.7336
+
+PVT SUMMARY
+Total operating conditions: 11
+Fastest condition: PVT10 (FF, 1.32 V, -20 C)
+Slowest condition: PVT11 (SS, 1.08 V, 85 C)
+Stage delay range: 35.02 - 75.73 ps
+Period range: 630.41 - 1363.14 ps
+Frequency range: 0.7336 - 1.5863 GHz
+Period deviation: -29.95% to +51.46%
+Frequency deviation: -33.98% to +42.77%
+Physical phase count remains constant: 18
+Limitations: uniform delay scaling only; jitter, mismatch, loading, and power are not modeled.
