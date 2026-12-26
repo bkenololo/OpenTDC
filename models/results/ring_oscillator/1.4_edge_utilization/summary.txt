@@ -1,0 +1,57 @@
+OpenTDC - 1.4 RO Edge Utilization
+
+Samples per architecture per PVT: 100,000
+Total event pairs: 2,200,000
+Random seed: 42
+Monte Carlo tolerance: 1.0%
+
+Nominal architecture comparison:
+  Single-edge:
+    Effective bins: 9
+    Fine code bits: 4
+    Mean bin width: 100.0000 ps
+    Analytical event RMS: 28.8675 ps
+    Empirical event RMS: 28.8937 ps
+    Analytical interval RMS: 40.8248 ps
+    Empirical interval RMS: 40.9280 ps
+    Interval RMS deviation: 0.2527%
+    Interval bias: 0.0401 ps
+  Dual-edge:
+    Effective bins: 18
+    Fine code bits: 5
+    Mean bin width: 50.0000 ps
+    Analytical event RMS: 14.4338 ps
+    Empirical event RMS: 14.4415 ps
+    Analytical interval RMS: 20.4124 ps
+    Empirical interval RMS: 20.4168 ps
+    Interval RMS deviation: 0.0216%
+    Interval bias: 0.0161 ps
+
+PVT specification compliance:
+  Single-edge:
+    Bin width range: 70.0450 - 151.4600 ps
+    Interval RMS range: 28.5958 - 61.8333 ps
+    Resolution target: 0/11 PASS
+    Precision target (quantization only): 1/11 PASS
+    Both targets: 0/11 PASS
+    Monte Carlo agreement: 11/11 PASS
+  Dual-edge:
+    Bin width range: 35.0225 - 75.7300 ps
+    Interval RMS range: 14.2979 - 30.9166 ps
+    Resolution target: 6/11 PASS
+    Precision target (quantization only): 10/11 PASS
+    Both targets: 6/11 PASS
+    Monte Carlo agreement: 11/11 PASS
+
+Overall Monte Carlo validation:
+  Agreement: 22/22 PASS
+  Maximum event RMS deviation: 0.2206%
+  Maximum interval RMS deviation: 0.3849%
+
+Model limitations:
+  Uniform bins and exact RO period knowledge.
+  Independent uniformly distributed START and STOP phases.
+  No jitter, metastability, mismatch, or capture loading.
+  PVT factors are preliminary normalized timing variations.
+  Quantization-only precision is not total TDC precision.
+  Architecture comparison is not hardware sign-off.
