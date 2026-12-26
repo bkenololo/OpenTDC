@@ -31,7 +31,8 @@ Architectural decisions are evaluated against the project specifications and ava
 - System and control
 
 ## Directory Structure
-
+- **`config.py`**: Shared project specifications and nominal model parameters.
+- **`pvt.py`**: Shared PVT operating conditions and normalized timing factors.
 - **Component folders** (`ring_oscillator/`, `coarse_counter/`, etc.): Contain the functional and mathematical models of individual TDC components.
 - **`experiments/`**: Contains scripts for architecture comparison, parameter sweeps, performance analysis, and visualization.
 - **`tests/`**: Contains unit tests to verify mathematical correctness and functional behaviour.
@@ -88,3 +89,30 @@ Numerical results and figures are automatically exported to:
 ```text
 models/results/<component>/<architecture_id>_<module>/
 ```
+### 4. PVT Operating Conditions
+
+The nominal RO model is derived from project specifications
+(9 stages, 50 ps stage delay, and 900 ps period).
+
+PVT variations are applied using normalized timing factors from
+Kenneth's preliminary RO_A characterization.
+
+| Case | Process | Voltage (V) | Temperature (°C) |
+|---|---|---:|---:|
+| PVT01 (Nominal) | TT | 1.20 | 27 |
+| PVT02 | SS | 1.20 | 27 |
+| PVT03 | FF | 1.20 | 27 |
+| PVT04 | SF | 1.20 | 27 |
+| PVT05 | FS | 1.20 | 27 |
+| PVT06 | TT | 1.08 | 27 |
+| PVT07 | TT | 1.32 | 27 |
+| PVT08 | TT | 1.20 | -20 |
+| PVT09 | TT | 1.20 | 85 |
+| PVT10 | FF | 1.32 | -20 |
+| PVT11 | SS | 1.08 | 85 |
+
+Shared specifications are defined in `config.py`, while PVT
+conditions and normalized timing factors are defined in `pvt.py`.
+
+These factors represent preliminary timing sensitivity rather
+than final optimized hardware performance.

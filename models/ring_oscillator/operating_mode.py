@@ -43,8 +43,15 @@ class FreeRunningRO:
         if not math.isfinite(time_ps) or time_ps < 0:
             raise ValueError("Time must be finite and non-negative")
 
-        # One transition propagates per stage delay.
-        return math.floor(time_ps / self.stage_delay_ps)
+        transitions = time_ps / self.stage_delay_ps
+        nearest = round(transitions)
+
+        # Resolve floating-point ambiguity at transition boundaries.
+        tolerance = 2 * math.ulp(transitions)
+        if abs(transitions - nearest) <= tolerance:
+            return nearest
+
+        return math.floor(transitions)
 
     def completed_cycles(self, time_ps: float) -> int:
         """Return the number of full periods elapsed since time zero."""

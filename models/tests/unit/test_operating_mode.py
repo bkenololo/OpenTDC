@@ -2,6 +2,11 @@
 import math
 import pytest
 from models.ring_oscillator.operating_mode import FreeRunningRO
+from models.pvt import PVT_CASES
+from models.config import (
+    RO_NOMINAL_PERIOD_PS,
+    RO_NOMINAL_FREQUENCY_HZ,
+)
 
 # Verify the nominal RO configuration against analytical values.
 def test_nominal_parameters():
@@ -127,3 +132,61 @@ def test_invalid_time(time):
     ro = FreeRunningRO()
     with pytest.raises(ValueError):
         ro.transition_count(time)
+
+# Functional validation across PVT conditions.
+@pytest.fixture(params=PVT_CASES, ids=lambda p: p.name)
+def pvt_ro(request):
+    pvt = request.param
+    ro = FreeRunningRO(stage_delay_ps=pvt.stage_delay_ps())
+    return pvt, ro
+
+def test_pvt_period(pvt_ro):
+    pvt, ro = pvt_ro
+    expected = RO_NOMINAL_PERIOD_PS * pvt.scale
+    assert ro.period_ps() == pytest.approx(expected)
+
+def test_pvt_frequency(pvt_ro):
+    pvt, ro = pvt_ro
+    expected = RO_NOMINAL_FREQUENCY_HZ / pvt.scale
+    assert ro.frequency_hz() == pytest.approx(expected)
+
+def test_pvt_unique_phase_states(pvt_ro):
+    _, ro = pvt_ro
+    states = {
+        ro.tap_states((i + 0.5) * ro.stage_delay_ps)
+        for i in range(ro.num_phases)
+    }
+    assert len(states) == ro.num_phases
+
+def test_pvt_single_tap_transition(pvt_ro):
+    _, ro = pvt_ro
+    for i in range(ro.num_phases):
+        before = ro.tap_states(
+            (i + 0.5) * ro.stage_delay_ps
+        )
+        after = ro.tap_states(
+            (i + 1.5) * ro.stage_delay_ps
+        )
+        changes = sum(a != b for a, b in zip(before, after))
+        assert changes == 1
+
+def test_pvt_periodicity(pvt_ro):
+    _, ro = pvt_ro
+    for i in range(ro.num_phases):
+        time_ps = (i + 0.5) * ro.stage_delay_ps
+        assert ro.tap_states(time_ps) == ro.tap_states(
+            time_ps + ro.period_ps()
+        )
+
+def test_pvt_transition_boundary(pvt_ro):
+    _, ro = pvt_ro
+    for i in range(1, 3 * ro.num_phases + 1):
+        boundary = i * ro.stage_delay_ps
+        assert ro.transition_count(boundary) == i
+
+def test_pvt_cycle_boundary(pvt_ro):
+    _, ro = pvt_ro
+    for cycle in range(1, 4):
+        time_ps = cycle * ro.period_ps()
+        assert ro.completed_cycles(time_ps) == cycle
+        assert ro.phase_index(time_ps) == 0
