@@ -1,0 +1,50 @@
+PLL-FREE RO FREQUENCY CHARACTERIZATION
+Architecture ID: 1.2
+Nominal period: 900.00 ps
+Nominal frequency: 1.1111 GHz
+
+FREQUENCY CHARACTERIZATION
+Case        Period (ps)     Freq (GHz)    Freq error (%)
+PVT01            900.00         1.1111              0.00
+PVT02           1032.92         0.9681            -12.87
+PVT03            785.03         1.2738             14.64
+PVT04            891.08         1.1222              1.00
+PVT05            909.26         1.0998             -1.02
+PVT06           1074.02         0.9311            -16.20
+PVT07            779.96         1.2821             15.39
+PVT08            826.88         1.2094              8.84
+PVT09            990.57         1.0095             -9.14
+PVT10            630.41         1.5863             42.77
+PVT11           1363.14         0.7336            -33.98
+
+TIMEBASE ERROR AT MAXIMUM MEASUREMENT RANGE
+True interval: 1000.00 ns
+Case         Measured (ns)        Error (ns)    Corrected (ns)
+PVT01            1000.0000            0.0000         1000.0000
+PVT02             871.3189         -128.6811         1000.0000
+PVT03            1146.4498          146.4498         1000.0000
+PVT04            1010.0071           10.0071         1000.0000
+PVT05             989.8179          -10.1821         1000.0000
+PVT06             837.9714         -162.0286         1000.0000
+PVT07            1153.9027          153.9027         1000.0000
+PVT08            1088.4269           88.4269         1000.0000
+PVT09             908.5652          -91.4348         1000.0000
+PVT10            1427.6533          427.6533         1000.0000
+PVT11             660.2405         -339.7595         1000.0000
+
+SUMMARY
+Total PVT conditions: 11
+Worst absolute timebase error: PVT10
+Maximum absolute error: 427.6533 ns
+Maximum ideal correction residual at full range: 1.164e-10 ps
+
+PERIOD ESTIMATION ACCURACY
+Estimation error (ppm)        Residual (ps)
+1                                    1.0000
+10                                  10.0000
+30                                  30.0000
+100                                100.0000
+1000                              1000.0000
+
+Limitations: static PVT, continuous cycle count, no quantization, jitter, or dynamic frequency drift.
+Ideal period correction assumes exact knowledge of the actual RO period.
