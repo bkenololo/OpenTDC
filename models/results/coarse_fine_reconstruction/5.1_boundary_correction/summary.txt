@@ -1,0 +1,63 @@
+5.1 - COARSE-FINE BOUNDARY CORRECTION
+Architecture status: Provisional
+
+VALIDATION RESULTS
+E1_boundary: 5400/5400 PASS
+E2_phase_based: 720/720 PASS
+E3_dual_edge: 53460/53460 PASS
+E4_faults: 918/918 PASS
+E5_timing: 120/120 PASS
+E6_pvt: 9636/9636 PASS
+E7_monte_carlo: 33/33 PASS
+E8_architecture_comparison: 3/3 PASS
+
+Overall validation: PASS
+Unique Monte Carlo event pairs: 1100000
+Architecture-pair evaluations: 3300000
+
+NOMINAL ARCHITECTURE COMPARISON
+phase_based
+  Storage: 12 bits
+  Ambiguous phases: 1
+  Event acceptance: 94.444444%
+  Pair acceptance: 89.393000%
+  Interval RMS: 20.402567 ps
+  Accepted coarse errors: 0
+  Primary fault undetected: 94.444444%
+  Common fault undetected: 94.444444%
+dual_edge
+  Storage: 24 bits
+  Ambiguous phases: 0
+  Event acceptance: 100.000000%
+  Pair acceptance: 100.000000%
+  Interval RMS: 20.410690 ps
+  Accepted coarse errors: 0
+  Primary fault undetected: 1.388889%
+  Common fault undetected: 100.000000%
+redundant
+  Storage: 36 bits
+  Ambiguous phases: 0
+  Event acceptance: 100.000000%
+  Pair acceptance: 100.000000%
+  Interval RMS: 20.410690 ps
+  Accepted coarse errors: 0
+  Primary fault undetected: 0.000000%
+  Common fault undetected: 100.000000%
+
+PVT PRECISION AND ACCEPTANCE
+phase_based: precision 10/11, worst RMS 30.987987 ps, minimum pair acceptance 88.949000%
+dual_edge: precision 10/11, worst RMS 30.950832 ps, minimum pair acceptance 100.000000%
+redundant: precision 10/11, worst RMS 30.950832 ps, minimum pair acceptance 100.000000%
+
+MODEL LIMITATIONS
+Fine phase is assumed correct.
+Counter observations are ideal delayed Gray states.
+Correction uses bounded timing uncertainty, not true event time.
+Redundant architecture uses three observed states with controlled offsets.
+Candidate intersection detects disagreement but does not perform majority voting.
+Common-mode counter faults may remain undetected.
+Faults are injected count offsets, not physical metastability probabilities.
+PVT scaling of counter delay is hypothetical.
+Storage estimates exclude counter-generation and selection logic.
+Physical area, power, setup and hold timing are not characterized.
+No final architecture decision is made automatically.

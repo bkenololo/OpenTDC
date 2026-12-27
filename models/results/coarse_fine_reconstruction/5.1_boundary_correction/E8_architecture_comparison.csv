@@ -1,0 +1,4 @@
+architecture,coarse_storage_bits,additional_storage_bits,ambiguous_phases,nominal_event_acceptance_pct,nominal_pair_acceptance_pct,nominal_interval_rms_ps,accepted_coarse_errors,primary_fault_undetected_pct,common_fault_undetected_pct,validation_pass
+phase_based,12,0,1,94.44444444444444,89.393,20.402566666200432,0,94.44444444444444,94.44444444444444,True
+dual_edge,24,12,0,100.0,100.0,20.41069017748111,0,1.3888888888888888,100.0,True
+redundant,36,24,0,100.0,100.0,20.41069017748111,0,0.0,100.0,True
