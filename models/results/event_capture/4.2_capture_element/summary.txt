@@ -1,0 +1,47 @@
+4.2 - CAPTURE ELEMENT ARCHITECTURE
+Architecture status: Provisional
+Comparison: Edge-triggered DFF vs event-opened latch
+
+E1 - Capture oracle: 720/720 PASS
+E2 - Transparency statistics: 110/110 PASS
+E3 - Aperture probability: 220/220 PASS
+E4 - Timing sensitivity: 2706/2706 PASS
+E5 - Rollover capture: 110/110 PASS
+E6 - Monte Carlo validation: 22/22 PASS
+Overall validation: PASS
+Monte Carlo captures: 2200000
+
+E7 - NOMINAL ARCHITECTURE COMPARISON
+Architecture: DFF
+Overwrite probability: 0.000000%
+Aperture exposure probability: 30.000000%
+Timestamp displacement bias: 0.000000 ps
+Timestamp displacement RMS: 0.000000 ps
+Output availability latency: 30.000000 ps
+Margin at 100 ps spacing: 70.000000 ps
+
+Architecture: Latch
+Overwrite probability: 100.000000%
+Aperture exposure probability: 20.000000%
+Timestamp displacement bias: 50.000000 ps
+Timestamp displacement RMS: 50.000000 ps
+Output availability latency: 70.000000 ps
+Margin at 100 ps spacing: 30.000000 ps
+
+PVT COMPLIANCE UNDER ASSUMED TIMING
+DFF ideal event fidelity: 11/11
+DFF output availability: 11/11
+Latch ideal event fidelity: 0/11
+Latch output availability: 11/11
+
+MODEL LIMITATIONS
+DFF captures at the event edge; latch opens at the event and retains at closing.
+Alternative event-closing latch architectures are not evaluated.
+Setup, hold, propagation, and transparency durations are assumed parameters.
+Aperture exposure is not a physical metastability probability.
+Aperture risk is flagged separately and does not corrupt the ideal snapshot.
+Timestamp displacement excludes quantization error and coarse capture incoherence.
+Latch delay compensation is not implemented.
+Output availability latency is not the full capture-bank recovery time.
+PVT scales RO timing only, not physical capture-cell delays.
+No actual area, power, or hardware timing comparison.
