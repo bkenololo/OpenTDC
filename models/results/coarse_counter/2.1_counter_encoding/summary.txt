@@ -1,0 +1,42 @@
+2.1 - COARSE COUNTER ENCODING
+Counter width: 12 bits
+Counter modulus: 4096
+
+FUNCTIONAL VERIFICATION
+Round-trip correctness: 4096/4096
+Unique Gray states: 4096/4096
+Single-bit adjacency: 4096/4096
+
+OUTPUT SWITCHING ACTIVITY
+Binary total transitions: 8190
+Gray total transitions: 4096
+Binary mean toggles: 1.999512
+Gray mean toggles: 1.000000
+Output switching reduction: 49.9878%
+
+ASYNCHRONOUS CAPTURE EXPERIMENT
+Samples per transition per encoding: 100000
+Random seed: 42
+Transition       Mode       Incoherent (%)    Max endpoint error
+0->1             Binary             0.0000                     0
+0->1             Gray               0.0000                     0
+1->2             Binary            33.2740                     1
+1->2             Gray               0.0000                     0
+3->4             Binary            49.9990                     3
+3->4             Gray               0.0000                     0
+7->8             Binary            59.9620                     7
+7->8             Gray               0.0000                     0
+15->16           Binary            66.8570                    15
+15->16           Gray               0.0000                     0
+255->256         Binary            80.0380                   255
+255->256         Gray               0.0000                     0
+2047->2048       Binary            84.8950                  2047
+2047->2048       Gray               0.0000                     0
+4095->0          Binary            84.5940                  2047
+4095->0          Gray               0.0000                     0
+
+MODEL LIMITATIONS
+Normalized illustrative bit delays, not physical timing.
+Only one isolated transition is considered.
+Metastability and overlapping transitions are excluded.
+Output switching activity is not total counter power.
