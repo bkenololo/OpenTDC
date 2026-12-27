@@ -1,0 +1,55 @@
+2.2 - COARSE COUNTER ARCHITECTURE
+Architecture status: PROVISIONAL
+Counter width: 12 bits
+Nominal RO period: 900.000 ps
+
+ILLUSTRATIVE TIMING ASSUMPTIONS
+Clock-to-Q delay: 80.000 ps
+Logic delay: 400.000 ps
+Setup time: 60.000 ps
+Timing margin: 40.000 ps
+Ripple stage delay: 80.000 ps
+
+SYNCHRONOUS TIMING
+Minimum clock period: 580.000 ps
+Maximum theoretical frequency: 1.724138 GHz
+Nominal setup slack: 320.000 ps
+Output settling time: 80.000 ps
+
+RIPPLE SETTLING
+Minimum settling time: 80.000 ps
+Mean settling time: 159.961 ps
+Maximum settling time: 960.000 ps
+Nominal unsettled transitions: 2/4096
+Nominal worst-case settling slack: -60.000 ps
+
+RO-PERIOD SENSITIVITY
+Synchronous setup pass: 11/11
+Ripple all transitions settled within period: 4/11
+Case     RO period    Sync slack    Ripple slack    Unsettled
+PVT01      900.000       320.000         -60.000            2
+PVT02     1032.917       452.917          72.917            0
+PVT03      785.032       205.032        -174.968            8
+PVT04      891.083       311.083         -68.917            2
+PVT05      909.258       329.258         -50.742            2
+PVT06     1074.022       494.022         114.022            0
+PVT07      779.962       199.962        -180.038            8
+PVT08      826.881       246.881        -133.119            4
+PVT09      990.573       410.573          30.573            0
+PVT10      630.405        50.405        -329.595           32
+PVT11     1363.140       783.140         403.140            0
+
+CLOCK ACTIVITY
+Synchronous normalized activity: 12.000000
+Ripple normalized activity: 1.999512
+Aggregate clock activity reduction: 83.337402%
+
+MODEL LIMITATIONS
+Digital delays are illustrative, not characterized hardware data.
+PVT sweep varies RO period only.
+Synchronous output skew and hold timing are excluded.
+Ripple transitions are isolated; overlapping transitions are excluded.
+Ripple settling requirement is not a maximum input frequency model.
+Clock activity reduction is not total power reduction.
+Actual Gray implementation and segmented carry logic are excluded.
+Final architecture selection requires hardware timing and power data.
