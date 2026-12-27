@@ -1,0 +1,53 @@
+4.3 - DIRECT ASYNCHRONOUS SAMPLING
+Architecture status: Fixed
+No event synchronization or clock-edge waiting.
+
+E1 - Direct capture: 14256/14256 PASS
+E2 - Sampling offsets: 209/209 PASS
+E3 - Aperture exposure: 110/110 PASS
+E4 - Rollover capture: 110/110 PASS
+E5 - Interval offsets: 121/121 PASS
+E6 - Monte Carlo validation: 55/55 PASS
+E7 - PVT compatibility: 11/11 PASS
+
+Overall validation: PASS
+Monte Carlo captures: 5500000
+Interval phase combinations: 121000000
+Ideal sampling errors: 0
+
+NOMINAL SAMPLING SENSITIVITY
+Offset -100 ps: displacement 100.000000%, bias -100.000000 ps, RMS 100.000000 ps
+Offset -75 ps: displacement 100.000000%, bias -75.000000 ps, RMS 79.056942 ps
+Offset -50 ps: displacement 100.000000%, bias -50.000000 ps, RMS 50.000000 ps
+Offset -40 ps: displacement 80.000000%, bias -40.000000 ps, RMS 44.721360 ps
+Offset -25 ps: displacement 50.000000%, bias -25.000000 ps, RMS 35.355339 ps
+Offset -20 ps: displacement 40.000000%, bias -20.000000 ps, RMS 31.622777 ps
+Offset -15 ps: displacement 30.000000%, bias -15.000000 ps, RMS 27.386128 ps
+Offset -10 ps: displacement 20.000000%, bias -10.000000 ps, RMS 22.360680 ps
+Offset -5 ps: displacement 10.000000%, bias -5.000000 ps, RMS 15.811388 ps
+Offset +0 ps: displacement 0.000000%, bias 0.000000 ps, RMS 0.000000 ps
+Offset +5 ps: displacement 10.000000%, bias 5.000000 ps, RMS 15.811388 ps
+Offset +10 ps: displacement 20.000000%, bias 10.000000 ps, RMS 22.360680 ps
+Offset +15 ps: displacement 30.000000%, bias 15.000000 ps, RMS 27.386128 ps
+Offset +20 ps: displacement 40.000000%, bias 20.000000 ps, RMS 31.622777 ps
+Offset +25 ps: displacement 50.000000%, bias 25.000000 ps, RMS 35.355339 ps
+Offset +40 ps: displacement 80.000000%, bias 40.000000 ps, RMS 44.721360 ps
+Offset +50 ps: displacement 100.000000%, bias 50.000000 ps, RMS 50.000000 ps
+Offset +75 ps: displacement 100.000000%, bias 75.000000 ps, RMS 79.056942 ps
+Offset +100 ps: displacement 100.000000%, bias 100.000000 ps, RMS 100.000000 ps
+
+PVT APERTURE EXPOSURE
+Minimum: 19.807214%
+Maximum: 42.829598%
+
+MODEL LIMITATIONS
+Ideal atomic coarse and fine capture.
+Sampling offsets represent common event-path displacement.
+Independent per-bit skew and metastability are excluded.
+Aperture exposure is not a physical failure probability.
+Setup and hold parameters are assumed, not characterized.
+Interval statistics assume independent uniform event phases.
+Sampling displacement is measured relative to the ideal quantized timestamp.
+Total TDC precision and quantization error are not evaluated here.
+Shared-bank recovery and validation are handled separately.
+PVT scales RO delay only.
