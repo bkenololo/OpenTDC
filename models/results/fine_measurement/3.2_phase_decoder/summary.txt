@@ -1,0 +1,43 @@
+3.2 - FINE PHASE DECODER
+Architecture: Fixed LUT-based Decoder
+Reference model: Independent ideal phase sequence
+
+E1 - Phase sequence
+Unique phase patterns: 18/18
+Phase sequence oracle PASS: 18/18
+
+E2 - Exhaustive nominal decoding
+Total raw patterns: 512
+Valid pattern decoding PASS: 18/18
+Invalid pattern identification PASS: 494/494
+Exhaustive decoding PASS: 512/512
+
+E3 - Round-trip validation
+Pattern round-trip PASS: 100/100
+Word round-trip PASS: 100/100
+
+E4 - Cyclic transition validation
+Single-bit transition PASS: 100/100
+Rollover transition PASS: 6/6
+
+E5 - Ideal RO compatibility
+Compatibility PASS: 7128/7128
+
+E6 - Scalability
+Stage configurations: 6
+Total exhaustive inputs: 35496
+Correct decodings: 35496
+Configuration PASS: 6/6
+Nominal fine code width: 5 bits
+Nominal dense LUT storage proxy: 3072 bits
+Nominal sparse mapping storage proxy: 252 bits
+
+MODEL LIMITATIONS
+The decoder represents ideal logical phase states.
+Q0 is defined as the least significant bit in packed words.
+Physical tap ordering and reference-edge alignment require validation.
+Invalid patterns are identified but not corrected.
+Additional interpolation is excluded from the current baseline.
+Storage proxies are not synthesized area, timing, or power estimates.
+Sparse mapping excludes lookup and validity-detection logic.
+PVT compatibility checks phase mapping, not physical decoder timing.

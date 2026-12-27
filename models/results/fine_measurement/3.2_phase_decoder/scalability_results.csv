@@ -1,0 +1,7 @@
+stages,total_patterns,expected_valid_patterns,actual_valid_patterns,invalid_patterns,valid_pattern_pct,fine_code_bits,correct_decodings,decoding_accuracy_pct,dense_lut_bits,sparse_mapping_bits,exhaustive_pass
+3,8,6,6,2,75.0,3,8,100.0,32,36,True
+5,32,10,10,22,31.25,4,32,100.0,160,90,True
+7,128,14,14,114,10.9375,4,128,100.0,640,154,True
+9,512,18,18,494,3.515625,5,512,100.0,3072,252,True
+11,2048,22,22,2026,1.07421875,5,2048,100.0,12288,352,True
+15,32768,30,30,32738,0.091552734375,5,32768,100.0,196608,600,True
