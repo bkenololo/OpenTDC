@@ -1,0 +1,65 @@
+2.5 - Counter Width Validation Summary
+
+Architecture: Fixed 12-bit synchronous full-rate counter
+Target range: 1.000000 us
+Nominal RO period: 900.000000 ps
+Selected counter states: 4096
+
+Nominal width characterization
+ 8-bit: states=   256, rollover=0.230400 us, headroom=-76.960000%, pass=False
+ 9-bit: states=   512, rollover=0.460800 us, headroom=-53.920000%, pass=False
+10-bit: states=  1024, rollover=0.921600 us, headroom=-7.840000%, pass=False
+11-bit: states=  2048, rollover=1.843200 us, headroom=84.320000%, pass=True
+12-bit: states=  4096, rollover=3.686400 us, headroom=268.640000%, pass=True
+13-bit: states=  8192, rollover=7.372800 us, headroom=637.280000%, pass=True
+14-bit: states= 16384, rollover=14.745600 us, headroom=1374.560000%, pass=True
+15-bit: states= 32768, rollover=29.491200 us, headroom=2849.120000%, pass=True
+16-bit: states= 65536, rollover=58.982400 us, headroom=5798.240000%, pass=True
+
+PVT range compliance
+ 8-bit: pass=0/11, min=0.161384 us, max=0.348964 us
+ 9-bit: pass=0/11, min=0.322767 us, max=0.697928 us
+10-bit: pass=4/11, min=0.645535 us, max=1.395855 us
+11-bit: pass=11/11, min=1.291070 us, max=2.791710 us
+12-bit: pass=11/11, min=2.582140 us, max=5.583420 us
+13-bit: pass=11/11, min=5.164279 us, max=11.166841 us
+14-bit: pass=11/11, min=10.328558 us, max=22.333681 us
+15-bit: pass=11/11, min=20.657117 us, max=44.667362 us
+16-bit: pass=11/11, min=41.314234 us, max=89.334724 us
+
+Selected 12-bit architecture
+PVT compliance: 11/11
+Worst-case PVT: PVT10
+Worst-case RO period: 630.405176 ps
+Minimum rollover period: 2.582140 us
+Maximum rollover period: 5.583420 us
+Worst-case safety factor: 2.582140
+Worst-case headroom: 158.213960%
+Minimum required width across PVT: 11 bits
+Selected width margin: 1 bits
+Minimum-width worst-case range: 1.291070 us
+Selected-width range increase: 100.000000%
+Selected-width clock activity increase: 9.090909%
+Exclusive range-based frequency limit: 4.096000 GHz
+
+Modular rollover validation
+Total test combinations: 2200
+Modular reconstruction PASS: 2200/2200
+Unambiguous intervals: 1320
+Ambiguous intervals: 880
+Maximum modular numerical error: 1.862645149231e-09 ps
+Maximum unambiguous reconstruction error: 1.862645149231e-09 ps
+
+Dataset coverage
+Width combinations: 9
+PVT combinations: 99
+Frequency combinations: 4059
+Rollover combinations: 2200
+
+Limitations
+Ideal coherent coarse-fine timestamps and constant RO period.
+PVT results use normalized RO operating conditions.
+Frequency limits represent range constraints, not hardware timing limits.
+Clock activity is a normalized proxy, not actual power or area.
+Multiple rollover periods cannot be recovered from modular timestamps alone.
+Actual hardware validation remains pending.

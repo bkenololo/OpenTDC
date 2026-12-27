@@ -1,0 +1,10 @@
+busy_time_ps,start_saved,duplicate_start_rejected,start_preserved,start_preserved_during_stop,pair_ready,start_preserved_after_stop,stop_saved,new_start_blocked_before_consume,pair_correct,storage_cleared,state_reset,integrity_pass
+0,True,True,True,True,True,True,True,True,True,True,True,True
+20,True,True,True,True,True,True,True,True,True,True,True,True
+50,True,True,True,True,True,True,True,True,True,True,True,True
+80,True,True,True,True,True,True,True,True,True,True,True,True
+100,True,True,True,True,True,True,True,True,True,True,True,True
+120,True,True,True,True,True,True,True,True,True,True,True,True
+150,True,True,True,True,True,True,True,True,True,True,True,True
+200,True,True,True,True,True,True,True,True,True,True,True,True
+300,True,True,True,True,True,True,True,True,True,True,True,True

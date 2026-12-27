@@ -1,0 +1,5 @@
+architecture,factor,bins,period_ps,resolution_ps,event_rms_ps,interval_rms_ps,maximum_event_error_ps,maximum_jitter_ps,resolution_pass,precision_pass,specification_pass
+RO Phase Sampling,1,18,900.0,50.0,14.433756729740645,20.412414523193153,25.0,15.545631755148024,True,True,True
+Additional Interpolation,2,36,900.0,25.0,7.216878364870323,10.206207261596576,12.5,19.947848672643037,True,True,True
+Additional Interpolation,3,54,900.0,16.666666666666668,4.811252243246882,6.804138174397718,8.333333333333334,20.660393313096723,True,True,True
+Additional Interpolation,4,72,900.0,12.5,3.6084391824351614,5.103103630798288,6.25,20.904046657684887,True,True,True

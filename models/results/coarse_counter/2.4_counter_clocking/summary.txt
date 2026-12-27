@@ -1,0 +1,50 @@
+2.4 - COARSE COUNTER CLOCKING
+Architecture status: PROVISIONAL
+Compared prescalers: 1, 2, 4, 8, 16
+Nominal RO period: 900.000 ps
+Main counter width: 12 bits
+
+NOMINAL CLOCKING AND TIMING
+M    Frequency(GHz)    Period(ps)    Setup slack(ps)
+1          1.111111       900.000            320.000
+2          0.555556      1800.000           1220.000
+4          0.277778      3600.000           3020.000
+8          0.138889      7200.000           6620.000
+16         0.069444     14400.000          13820.000
+
+EXHAUSTIVE TIMESTAMP RECONSTRUCTION
+Total tested states: 126976
+M    States    Raw RMS(ps)    Raw max(ps)    Corrected max(ps)
+1       4096          0.000          0.000             0.000000
+2       8192        636.396        900.000             0.000000
+4      16384       1683.746       2700.000             0.000000
+8      32768       3764.970       6300.000             0.000000
+16     65536       7923.068      13500.000             0.000000
+
+PVT TIMING AND ROLLOVER
+M    Setup pass    Min slack(ps)    Min rollover(us)    Range pass
+1    11/11               50.405            2.582140          11/11
+2    11/11              680.810            5.164279          11/11
+4    11/11             1941.621           10.328558          11/11
+8    11/11             4463.241           20.657117          11/11
+16   11/11             9506.483           41.314234          11/11
+
+CLOCK ACTIVITY
+M    Main activity    Divider activity    Total activity    Reduction(%)
+1        12.000000            0.000000         12.000000        0.000000
+2         6.000000            1.000000          7.000000       41.666667
+4         3.000000            1.500000          4.500000       62.500000
+8         1.500000            1.750000          3.250000       72.916667
+16        0.750000            1.875000          2.625000       78.125000
+
+MODEL LIMITATIONS
+Digital timing parameters are illustrative.
+PVT sweep varies RO period only.
+Setup slack applies to the main counter, not the divider.
+Divider state and main counter are assumed coherent.
+Timestamp reconstruction uses exact fine phase and RO period.
+Missing-cycle error excludes fine quantization and timebase error.
+Rollover period is not independently verified usable measurement range.
+Clock activity assumes a conventional ripple divider.
+Clock activity reduction is not total power reduction.
+Final architecture selection requires hardware validation.

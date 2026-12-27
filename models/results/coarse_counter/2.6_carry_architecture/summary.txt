@@ -1,0 +1,53 @@
+2.6 - PIPELINED SEGMENTED CARRY PREDICTION
+Architecture: Fixed 12-bit, four 3-bit segments, two-cycle prediction
+Reference: Independent mathematical modulo counter
+
+FUNCTIONAL VALIDATION
+Continuous cycles tested: 12288
+State checks passed: 12288/12288
+Transition checks passed: 12288/12288
+Carry alignment passed: 12288/12288
+Maximum absolute count error: 0
+Full rollovers tested: 3
+
+INITIALIZATION VALIDATION
+Initialization cases: 20485
+Initialization cycles tested: 122880
+Initialization passed: 20485/20485
+Count errors: 0
+Carry errors: 0
+
+ANALYTICAL TIMING
+Normal minimum period: 580.000000 ps
+Segmented minimum period: 330.000000 ps
+Normal Fmax: 1.724138 GHz
+Segmented Fmax: 3.030303 GHz
+Period reduction: 43.103448%
+Fmax improvement: 75.757576%
+Critical paths: ('local_increment',)
+Timing sweep records: 108
+
+PVT TIMING COMPLIANCE
+Normal: 11/11 PASS
+Normal worst setup slack: 50.405176 ps
+Segmented: 11/11 PASS
+Segmented worst setup slack: 300.405176 ps
+
+BASELINE HARDWARE OVERHEAD
+Counter bits: 12
+Additional registers: 6
+Total logical registers: 18
+Register overhead: 50.000000%
+Counter data toggles per rollover: 8190
+Pipeline data toggles per rollover: 2336
+Total data toggles per rollover: 10526
+Mean data toggles per cycle: 2.569824
+Segment width configurations passed: 5/5
+
+LIMITATIONS
+Timing delays are illustrative assumptions, not measured hardware delays.
+PVT analysis varies RO period only, not digital cell delays.
+Register counts and activity exclude Gray encoding and synthesis optimization.
+Register transitions do not represent total circuit power.
+Arbitrary initialization is a reference-model feature.
+Actual RTL equivalence, timing, area and power validation remain pending.

@@ -1,0 +1,43 @@
+4.1 - SHARED CAPTURE BANK ARCHITECTURE
+Architecture: Fixed Shared Capture Bank
+Raw snapshot width: 21 bits
+Nominal assumed busy time: 80 ps
+Minimum target event spacing: 100 ps
+Nominal assumed timing margin: 20 ps
+
+E1 - Snapshot correctness: 72/72 PASS
+E2 - Continuous operation: 2200/2200 PASS
+E3 - Storage integrity: 9/9 PASS
+E4 - Busy-time sensitivity: 693/693 PASS
+E5 - Rollover capture: 55/55 PASS
+E6 - PVT compatibility: 14256/14256 PASS
+E7 - Repeated acquisition: 5000/5000 PASS
+
+Overall validation: PASS
+Snapshot mismatches: 0
+Acquisition-induced mismatches: 0
+Storage integrity failures: 0
+Busy-time classification failures: 0
+Rollover failures: 0
+Repeated acquisition failures: 0
+
+BUSY-TIME SENSITIVITY AT 100 PS SPACING
+Busy time 0 ps: margin 100 ps, PASS
+Busy time 20 ps: margin 80 ps, PASS
+Busy time 50 ps: margin 50 ps, PASS
+Busy time 80 ps: margin 20 ps, PASS
+Busy time 100 ps: margin 0 ps, PASS
+Busy time 120 ps: margin -20 ps, FAIL
+Busy time 150 ps: margin -50 ps, FAIL
+Busy time 200 ps: margin -100 ps, FAIL
+Busy time 300 ps: margin -200 ps, FAIL
+
+MODEL LIMITATIONS
+Atomic ideal snapshots; metastability and sampling skew excluded.
+Busy time is an assumed parameter, not measured hardware timing.
+Coarse counter increments at fine-phase rollover.
+Persistent START and STOP storage is a proposed functional implementation.
+Only one outstanding measurement pair is supported.
+PVT scales the RO stage delay but not capture-bank busy time.
+No physical area, power, timing, or throughput claim.
+Repeated acquisition uses deterministic event spacing.

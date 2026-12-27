@@ -1,0 +1,44 @@
+4.4 - CAPTURE RELIABILITY
+Architecture: Settling + Validation (Fixed)
+
+E1 - Settling correctness: 2718/2718 PASS
+E2 - Pattern validation: 512/512 PASS
+E3 - Latency sensitivity: 13981/13981 PASS
+E4 - Fault injection: 9216/9216 PASS
+E5 - PVT sensitivity: 88/88 PASS
+E6 - Monte Carlo: 11/11 PASS
+E7 - Timing budget: 7626/7626 PASS
+
+Overall validation: PASS
+Monte Carlo captures: 1100000
+
+NOMINAL TIMING
+Settling time: 50 ps
+Validation time: 20 ps
+Total latency: 70 ps
+Margin against 100 ps budget: 30 ps
+
+FAULT DETECTION
+Valid patterns: 18
+Invalid patterns: 494
+Corrupted captures: 9198
+Rejected corrupted captures: 8892
+Undetected corrupted captures: 306
+Uniform nonzero-mask detection coverage: 96.673190%
+
+HYPOTHETICAL PVT TIMING
+Nominal configuration budget pass: 10/11
+Minimum margin: -6.021978 ps
+Maximum margin: 50.968486 ps
+
+MODEL LIMITATIONS
+Settling and validation delays are assumed.
+PVT timing scaling is hypothetical, not characterized digital cell timing.
+Captured data represents the settled register state.
+No physical metastability resolution or MTBF model.
+Residual fine-bit errors are independent.
+Fine pattern validation cannot detect all corrupted valid patterns.
+Coarse Gray range validation cannot detect in-range bit corruption.
+Coarse-fine coherence is not guaranteed by pattern validation.
+Processing latency is not necessarily shared-bank recovery time.
+The 100 ps budget is a conditional serial-processing assumption.

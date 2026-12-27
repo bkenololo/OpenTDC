@@ -1,0 +1,6 @@
+prescaler,tested_states,uncorrected_mean_error_ps,uncorrected_rms_error_ps,uncorrected_max_abs_error_ps,uncorrected_exact_pct,corrected_mean_error_ps,corrected_rms_error_ps,corrected_max_abs_error_ps,corrected_exact_pct,additional_state_bits
+1,4096,0.0,0.0,0.0,100.0,0.0,0.0,0.0,100.0,0
+2,8192,-450.0,636.3961030678928,900.0,50.0,0.0,0.0,0.0,100.0,1
+4,16384,-1350.0,1683.7458240482736,2700.0,25.0,0.0,0.0,0.0,100.0,2
+8,32768,-3150.0,3764.97011940334,6300.0,12.5,0.0,0.0,0.0,100.0,3
+16,65536,-6750.0,7923.067587746554,13500.0,6.25,0.0,0.0,0.0,100.0,4

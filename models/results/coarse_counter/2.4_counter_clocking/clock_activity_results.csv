@@ -1,0 +1,6 @@
+prescaler,main_clock_activity,divider_clock_activity,total_clock_activity,main_activity_reduction_pct,total_activity_reduction_pct,additional_state_bits,total_state_bits
+1,12.0,0,12.0,0.0,0.0,0,12
+2,6.0,1.0,7.0,50.0,41.666666666666664,1,13
+4,3.0,1.5,4.5,75.0,62.5,2,14
+8,1.5,1.75,3.25,87.5,72.91666666666667,3,15
+16,0.75,1.875,2.625,93.75,78.125,4,16

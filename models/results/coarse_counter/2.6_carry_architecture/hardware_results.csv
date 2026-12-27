@@ -1,0 +1,6 @@
+segment_bits,num_segments,prediction_registers,carry_registers,additional_registers,total_registers,register_overhead_pct,normalized_clock_activity,counter_toggles,pipeline_toggles,total_data_toggles,mean_data_toggles_per_cycle,count_errors,carry_errors,pass
+2,6,5,5,10,22,83.33333333333333,22.0,8190,5456,13646,3.33154296875,0,0,True
+3,4,3,3,6,18,50.0,18.0,8190,2336,10526,2.56982421875,0,0,True
+4,3,2,2,4,16,33.333333333333336,16.0,8190,1088,9278,2.26513671875,0,0,True
+6,2,1,1,2,14,16.666666666666668,14.0,8190,256,8446,2.06201171875,0,0,True
+12,1,0,0,0,12,0.0,12.0,8190,0,8190,1.99951171875,0,0,True

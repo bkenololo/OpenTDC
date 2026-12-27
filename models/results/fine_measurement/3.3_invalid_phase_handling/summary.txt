@@ -1,0 +1,54 @@
+3.3 - INVALID PHASE PATTERN HANDLING
+Architecture: Fixed Reject Invalid Pattern
+Reference model: Ideal LUT decoder with digital fault injection
+
+E1 - Exhaustive fault injection
+Total configurations: 9216
+Classification PASS: 9216/9216
+Phase error PASS: 9216/9216
+No-fault acceptance: 18/18
+Corrupted configurations: 9198
+Rejected corrupted configurations: 8892
+Undetected corrupted configurations: 306
+Uniform nonzero-mask detection coverage: 96.673190%
+
+E2 - Single-bit detection coverage
+Detected: 126/162
+Undetected: 36/162
+Detection coverage: 77.777778%
+Analytical fault-count PASS: 10/10
+
+E3 - Residual phase error
+Single-bit residual magnitude: 50.000000 ps
+Maximum residual magnitude: 450.000000 ps
+
+E4 - Probability sensitivity
+Probability validation PASS: 26/26
+Maximum analytical deviation: 5.551115e-16
+
+E5 - Monte Carlo validation
+Independent pair trials: 800000
+Event captures: 1600000
+Validation PASS: 48/48
+Maximum absolute probability deviation: 0.192805 percentage points
+
+E6 - Measurement pair acceptance
+Probability conservation PASS: 26/26
+
+E7 - PVT timing-error scaling
+Scaling PASS: 99/99
+Minimum single-bit residual magnitude: 35.022510 ps
+Maximum single-bit residual magnitude: 75.729984 ps
+
+MODEL LIMITATIONS
+Fault masks are abstract digital bit flips, not physical metastability.
+Bit-error probability assumes independent identical tap error probabilities.
+START and STOP capture errors are assumed independent.
+Valid but corrupted patterns cannot be detected by rejection alone.
+Phase error uses the shortest cyclic distance with negative half-cycle ties.
+Residual phase errors exclude quantization, jitter, and coarse reconstruction.
+Corrupted accepted pairs may have canceling phase errors.
+Throughput is normalized to attempted pairs, not measured hardware throughput.
+PVT scaling uses ideal normalized uniform bin widths.
+Additional interpolation and physical timing are excluded.
+Blank CSV error fields indicate rejected measurements or undefined coverage.

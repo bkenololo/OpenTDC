@@ -1,0 +1,5 @@
+factor,base_bins,total_bins,additional_bins,fine_code_bits,bin_count_overhead_pct,resolution_improvement_factor
+1,18,18,0,5,0.0,1.0
+2,18,36,18,6,100.0,2.0
+3,18,54,36,6,200.0,3.0
+4,18,72,54,7,300.0,4.0
