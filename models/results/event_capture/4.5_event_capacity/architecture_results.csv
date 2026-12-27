@@ -1,0 +1,6 @@
+architecture,depth,payload_storage_bits,additional_storage_bits,storage_overhead_pct,maximum_buffered_measurements,readout_capacity_mhz,burst_16_acceptance_pct,periodic_1mhz_acceptance_pct,validation_pass
+single_hit,1,24,0,0,1,1.0,6.25,50.0,True
+multi_hit,2,48,24,100,2,1.0,12.5,100.0,True
+multi_hit,4,96,72,300,4,1.0,25.0,100.0,True
+multi_hit,8,192,168,700,8,1.0,50.0,100.0,True
+multi_hit,16,384,360,1500,16,1.0,100.0,100.0,True

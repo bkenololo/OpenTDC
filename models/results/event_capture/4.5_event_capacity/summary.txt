@@ -1,0 +1,46 @@
+4.5 - EVENT CAPACITY
+Architecture status: Provisional
+Single-hit versus buffered multi-hit
+
+E1 - Burst capacity: 320/320 PASS
+E2 - Sustained throughput: 45/45 PASS
+E3 - Service sensitivity: 100/100 PASS
+E4 - Recovery sensitivity: 200/200 PASS
+E5 - PVT sensitivity: 55/55 PASS
+E6 - Monte Carlo: 30/30 PASS
+E7 - Architecture comparison: 5/5 PASS
+
+Overall validation: PASS
+Monte Carlo offered measurements: 3000000
+
+ARCHITECTURE COMPARISON
+Depth 1: storage 24 bits, burst acceptance 6.250000%, periodic 1 MHz acceptance 50.000000%
+Depth 2: storage 48 bits, burst acceptance 12.500000%, periodic 1 MHz acceptance 100.000000%
+Depth 4: storage 96 bits, burst acceptance 25.000000%, periodic 1 MHz acceptance 100.000000%
+Depth 8: storage 192 bits, burst acceptance 50.000000%, periodic 1 MHz acceptance 100.000000%
+Depth 16: storage 384 bits, burst acceptance 100.000000%, periodic 1 MHz acceptance 100.000000%
+
+RANDOM ARRIVALS AT TARGET 1 MHz
+Depth 1: acceptance 50.046000%, loss 49.954000%
+Depth 2: acceptance 73.150000%, loss 26.850000%
+Depth 4: acceptance 86.997000%, loss 13.003000%
+Depth 8: acceptance 93.559000%, loss 6.441000%
+Depth 16: acceptance 96.763000%, loss 3.237000%
+
+HYPOTHETICAL PVT RECOVERY
+Spacing pass: 10/11
+Worst margin: -21.167974 ps
+
+MODEL LIMITATIONS
+One active START-STOP pair at a time.
+Multi-hit represents buffered completed measurements.
+A storage slot is reserved at START.
+Readout service is deterministic and automatic.
+Random arrivals have a minimum 200 ps pair separation.
+Recovery and readout service times are assumed.
+PVT recovery scaling is hypothetical.
+Storage estimates include payload bits only.
+FIFO control, pointer, and physical implementation costs are excluded.
+No physical area, power, or timing characterization.
+Timestamp quantization and reconstruction are excluded.
+Overlapping START-STOP pairs are not supported.
