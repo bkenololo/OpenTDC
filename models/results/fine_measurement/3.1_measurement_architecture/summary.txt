@@ -1,0 +1,74 @@
+3.1 - FINE MEASUREMENT ARCHITECTURE
+Architecture status: RO Phase Sampling provisional
+Additional interpolation evaluated as an ideal fallback
+
+E1 - Nominal architecture comparison
+K=1: bins=18, resolution=50.000000 ps, event RMS=14.433757 ps, interval RMS=20.412415 ps, PASS=True
+K=2: bins=36, resolution=25.000000 ps, event RMS=7.216878 ps, interval RMS=10.206207 ps, PASS=True
+K=3: bins=54, resolution=16.666667 ps, event RMS=4.811252 ps, interval RMS=6.804138 ps, PASS=True
+K=4: bins=72, resolution=12.500000 ps, event RMS=3.608439 ps, interval RMS=5.103104 ps, PASS=True
+
+E2 - Monte Carlo validation
+Event pairs per scenario: 100000
+Scenarios: 32
+Validation PASS: 32/32
+Maximum analytical deviation: 0.441770%
+
+E3 - PVT sensitivity
+K=1: resolution PASS=6/11, precision PASS=10/11, combined PASS=6/11
+  Worst resolution=75.729984 ps, worst interval RMS=30.916637 ps
+K=2: resolution PASS=11/11, precision PASS=11/11, combined PASS=11/11
+  Worst resolution=37.864992 ps, worst interval RMS=15.458318 ps
+K=3: resolution PASS=11/11, precision PASS=11/11, combined PASS=11/11
+  Worst resolution=25.243328 ps, worst interval RMS=10.305546 ps
+K=4: resolution PASS=11/11, precision PASS=11/11, combined PASS=11/11
+  Worst resolution=18.932496 ps, worst interval RMS=7.729159 ps
+
+E4 - Mismatch sensitivity
+Mismatch realizations: 2000
+Calibration non-degradation: 2000/2000
+K=1, CV=30%: mean raw RMS=32.062131 ps, mean calibrated RMS=22.869470 ps, mean improvement=26.741191%
+K=2, CV=30%: mean raw RMS=19.498388 ps, mean calibrated RMS=11.451838 ps, mean improvement=38.585923%
+K=3, CV=30%: mean raw RMS=15.231717 ps, mean calibrated RMS=7.676997 ps, mean improvement=47.179413%
+K=4, CV=30%: mean raw RMS=12.917994 ps, mean calibrated RMS=5.772119 ps, mean improvement=53.084431%
+
+E5 - Jitter sensitivity
+K=1: maximum independent event jitter=15.545632 ps
+K=2: maximum independent event jitter=19.947849 ps
+K=3: maximum independent event jitter=20.660393 ps
+K=4: maximum independent event jitter=20.904047 ps
+
+E6 - Logical complexity
+K=1: bins=18, additional bins=0, code bits=5, bin overhead=0.00%
+K=2: bins=36, additional bins=18, code bits=6, bin overhead=100.00%
+K=3: bins=54, additional bins=36, code bits=6, bin overhead=200.00%
+K=4: bins=72, additional bins=54, code bits=7, bin overhead=300.00%
+
+E7 - Minimum interpolation requirement
+PVT01: minimum factor=1, resolution=50.000000 ps, interval RMS=20.412415 ps, PASS=True
+PVT02: minimum factor=2, resolution=28.692134 ps, interval RMS=11.713515 ps, PASS=True
+PVT03: minimum factor=1, resolution=43.612899 ps, interval RMS=17.804892 ps, PASS=True
+PVT04: minimum factor=1, resolution=49.504604 ps, interval RMS=20.210170 ps, PASS=True
+PVT05: minimum factor=2, resolution=25.257171 ps, interval RMS=10.311197 ps, PASS=True
+PVT06: minimum factor=2, resolution=29.833955 ps, interval RMS=12.179661 ps, PASS=True
+PVT07: minimum factor=1, resolution=43.331211 ps, interval RMS=17.689893 ps, PASS=True
+PVT08: minimum factor=1, resolution=45.937856 ps, interval RMS=18.754051 ps, PASS=True
+PVT09: minimum factor=2, resolution=27.515913 ps, interval RMS=11.233324 ps, PASS=True
+PVT10: minimum factor=1, resolution=35.022510 ps, interval RMS=14.297880 ps, PASS=True
+PVT11: minimum factor=2, resolution=37.864992 ps, interval RMS=15.458318 ps, PASS=True
+Worst-case minimum ideal factor: 2
+Selected factor compliance: 11/11
+
+MODEL LIMITATIONS
+PVT cases represent normalized RO period variation.
+Interpolation is modeled as ideal subdivision, not a physical circuit.
+Mismatch is modeled using normalized independent lognormal bin widths.
+Calibration assumes exact knowledge of physical bin boundaries.
+Jitter represents independent additive event timing errors.
+Logical bin counts do not represent physical delay cells, area, or power.
+Capture errors, metastability, correlated jitter, and physical timing are excluded.
+
+ENGINEERING INTERPRETATION
+Retain baseline RO phase sampling if analog optimization satisfies the specification.
+Evaluate additional interpolation if the physical baseline fails resolution or precision.
+The minimum ideal factor is not a hardware architecture sign-off.
