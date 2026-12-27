@@ -1,0 +1,49 @@
+5.3 - COUNTER ROLLOVER HANDLING
+Architecture: Modular Arithmetic
+Architecture status: Fixed
+
+VALIDATION RESULTS
+E1_boundary: 1752/1752 PASS
+E2_fine_phases: 3564/3564 PASS
+E3_start_states: 8/8 PASS
+E4_counter_width: 99/99 PASS
+E5_aliasing: 120/120 PASS
+E6_range_boundary: 550/550 PASS
+E7_monte_carlo: 11/11 PASS
+E8_pvt: 11/11 PASS
+
+Overall validation: PASS
+Exhaustive start-state evaluations: 589824
+Monte Carlo event pairs: 1100000
+Monte Carlo wrapped pairs: 150502
+Monte Carlo oracle errors: 0
+
+NOMINAL CONFIGURATION
+Counter width: 12 bits
+Counter modulus: 4096
+Timestamp modulus: 73728 bins
+Timestamp bin width: 17 bits
+Rollover period: 3686400.000000 ps
+Guaranteed range: 3686350.000000 ps
+
+PVT PERFORMANCE
+Range pass: 11/11
+Minimum rollover period: 2582139.602534 ps
+Maximum rollover period: 5583420.260352 ps
+Minimum guaranteed range: 2582104.580025 ps
+Minimum range safety factor: 2.582105
+Maximum required counter bits: 11
+Precision pass: 10/11
+Maximum Monte Carlo RMS deviation: 0.449842%
+
+MODEL LIMITATIONS
+Coarse counts are assumed corrected and fine phases valid.
+Integer-bin arithmetic assumes uniform fine-bin widths.
+The modulus is not a power of two.
+Multiple complete wraps cannot be recovered from two snapshots.
+Identical snapshots can represent zero or an aliased full-period interval.
+The reference range guard uses unwrapped event information.
+Hardware requires an external interval bound or timeout to prevent aliasing.
+No hardware timeout mechanism is implemented in this module.
+Nonuniform calibrated timestamps remain supported by the 5.2 model.
+Physical arithmetic latency, power, and area are not characterized.
