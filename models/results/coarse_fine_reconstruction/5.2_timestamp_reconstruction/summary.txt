@@ -1,0 +1,46 @@
+5.2 - TIMESTAMP RECONSTRUCTION
+Architecture: Reconstruct Then Subtract
+Architecture status: Fixed
+
+VALIDATION RESULTS
+E1_timestamps: 1386/1386 PASS
+E2_intervals: 16137/16137 PASS
+E3_gray_equivalence: 135168/135168 PASS
+E4_calibration: 66/66 PASS
+E5_offsets: 49/49 PASS
+E6_numeric_precision: 66/66 PASS
+E7_monte_carlo: 11/11 PASS
+E8_pvt: 11/11 PASS
+
+Overall validation: PASS
+Monte Carlo event pairs: 1100000
+
+NOMINAL PERFORMANCE
+RO period: 900.000000 ps
+Mean bin width: 50.000000 ps
+Event RMS: 14.433757 ps
+Interval RMS: 20.412415 ps
+Timestamp modulus: 3686400.000000 ps
+Integer timestamp bits: 22
+
+PVT PERFORMANCE
+Resolution pass: 6/11
+Precision pass: 10/11
+Worst interval RMS: 30.916637 ps
+Maximum Monte Carlo RMS deviation: 0.352041%
+Maximum internal integer timestamp bits: 23
+Maximum internal timestamp bits with 8 fractional bits: 31
+Maximum Q8 timestamp rounding error: 0.003888800 ps
+
+MODEL LIMITATIONS
+Coarse input is assumed corrected by the boundary correction stage.
+Fine phase is assumed valid and correctly decoded.
+Bin-center reconstruction is used.
+Nonuniform bin widths are synthetic calibration inputs.
+A shared fine-bin LUT is used for START and STOP.
+Channel offsets are assumed known and constant.
+Offset compensation is applied after modular subtraction.
+Numerical precision sweep models final timestamp rounding only.
+Fixed-point multiplication and calibrated LUT coefficient rounding are excluded.
+Detailed rollover verification is deferred to 5.3.
+No physical timing, power, or area characterization.
