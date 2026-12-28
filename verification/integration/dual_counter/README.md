@@ -3,7 +3,7 @@
 ## Cara menjalankan
 Di container IIC-OSIC-TOOLS 2026.12:
 
-    cd /foss/designs/OpenTDC/verification/dual_counter
+    cd verification/integration/dual_counter
     make
 
 Waveform (di host, venv proyek): python plot_waveform.py

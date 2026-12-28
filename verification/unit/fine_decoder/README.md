@@ -3,7 +3,7 @@
 ## Cara menjalankan
 Di container IIC-OSIC-TOOLS 2026.12:
 
-    cd /foss/designs/OpenTDC/verification/fine_decoder
+    cd verification/unit/fine_decoder
     make
     sh check_storage.sh
 

@@ -3,7 +3,7 @@
 ## Cara menjalankan
 Di container IIC-OSIC-TOOLS 2026.12:
 
-    cd /foss/designs/OpenTDC/verification/ro_model
+    cd verification/unit/ro_model
     make
     make DELAY=1
     make DELAY=7

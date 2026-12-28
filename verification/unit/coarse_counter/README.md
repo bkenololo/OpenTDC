@@ -3,7 +3,7 @@
 ## Cara menjalankan
 Di dalam container IIC-OSIC-TOOLS 2026.12:
 
-    cd /foss/designs/OpenTDC/verification/coarse_counter
+    cd verification/unit/coarse_counter
     make
 
 ## Hasil

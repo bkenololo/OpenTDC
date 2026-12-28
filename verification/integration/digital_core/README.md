@@ -3,7 +3,7 @@
 ## Cara menjalankan
 Di container IIC-OSIC-TOOLS 2026.12:
 
-    cd /foss/designs/OpenTDC/verification/digital_core
+    cd verification/integration/digital_core
     make
     sh synth_check.sh
 

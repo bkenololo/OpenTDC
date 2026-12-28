@@ -3,7 +3,7 @@
 ## Cara menjalankan
 Di container IIC-OSIC-TOOLS 2026.12:
 
-    cd /foss/designs/OpenTDC/verification/coarse_reconstruction
+    cd verification/unit/coarse_reconstruction
     make
     sh check_storage.sh
 
