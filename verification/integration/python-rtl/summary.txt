@@ -1,0 +1,9 @@
+seed=42 cases=10550 mismatches=0
+  phase: 324 cases, 0 mismatches
+  cycle: 16 cases, 0 mismatches
+  rollover: 6 cases, 0 mismatches
+  range: 4 cases, 0 mismatches
+  random_short: 10000 cases, 0 mismatches
+  random_long: 200 cases, 0 mismatches
+random quantization error: n=10200 mean=-0.03 ps rms=20.39 ps (ideal 20.41)
+error range (matched): -48 .. 48 ps
