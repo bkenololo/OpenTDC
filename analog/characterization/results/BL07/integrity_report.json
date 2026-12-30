@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "dataset": "preliminary_v0.1",
+  "operating_points": 24,
+  "phase_bin_rows": 666,
+  "node_metric_rows": 333,
+  "numerical_comparisons": 1837,
+  "hashed_dataset_files": 8,
+  "classification": "PRELIMINARY_REFERENCE",
+  "raw_waveform_reextraction": false,
+  "publication_performed": false,
+  "manifest_sha256": "e517c03db4e951dae030dbf8b7e5e7ac28ae51344274560f6c96d8315835264e"
+}

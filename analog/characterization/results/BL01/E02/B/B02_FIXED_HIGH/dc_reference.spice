@@ -1,0 +1,35 @@
+BL01-E02B B02_FIXED_HIGH DC reference
+
+.lib /foss/pdks/ihp-sg13g2/libs.tech/ngspice/models/cornerMOSlv.lib mos_tt
+.temp 27
+
+VSUP vdd 0 1.2
+
+XN out gate 0 0 sg13_lv_nmos
++ w=0.35u l=0.34u ng=1 m=1
+
+XP out gate vdd vdd sg13_lv_pmos
++ w=0.35u l=0.28u ng=1 m=1
+
+
+VG gate 0 0
+
+VOFF offset 0 1.2
+ED out offset gate 0 0.0
+
+.control
+set wr_vecnames
+set wr_singlescale
+set numdgt=15
+
+dc VG 0 1.2 0.0025
+
+let vg_v = v(gate)
+let vd_v = v(out)
+let ig_a = -i(VG)
+
+wrdata results/BL01/E02/B/B02_FIXED_HIGH/gate_leakage.dat vg_v vd_v ig_a
+
+quit
+.endc
+.end

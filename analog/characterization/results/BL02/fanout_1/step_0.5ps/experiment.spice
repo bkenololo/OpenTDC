@@ -1,0 +1,41 @@
+BL02 physical fanout 1
+.lib /foss/pdks/ihp-sg13g2/libs.tech/ngspice/models/cornerMOSlv.lib mos_tt
+.temp 27
+
+VDRV vddd 0 1.2
+
+VIN in 0 PULSE(0 1.2 1n 20p 20p 1n 4n)
+
+
+XND x in 0 0 sg13_lv_nmos
++ w=0.35u l=0.34u ng=1 m=1
+
+XPD x in vddd vddd sg13_lv_pmos
++ w=0.35u l=0.28u ng=1 m=1
+
+
+
+VLOAD1 vddl1 0 1.2
+
+* Zero-volt input current sensor.
+VSENSE1 x g1 0
+
+XNL1 y1 g1 0 0 sg13_lv_nmos
++ w=0.35u l=0.34u ng=1 m=1
+
+XPL1 y1 g1 vddl1 vddl1 sg13_lv_pmos
++ w=0.35u l=0.28u ng=1 m=1
+
+
+.control
+set wr_vecnames
+set wr_singlescale
+set numdgt=15
+
+tran 0.5p 4n 0 0.5p
+
+wrdata results/BL02/fanout_1/step_0.5ps/waveform.dat v(in) v(x) i(VDRV) v(y1) i(VSENSE1) i(VLOAD1)
+
+quit
+.endc
+.end

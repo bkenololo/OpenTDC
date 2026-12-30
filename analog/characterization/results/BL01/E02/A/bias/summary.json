@@ -1,0 +1,83 @@
+{
+  "experiment": "BL01-E02-A02",
+  "process": "TT",
+  "temperature_C": 27,
+  "supply_V": 1.2,
+  "nmos_width_um": 0.35,
+  "nmos_length_um": 0.34,
+  "pmos_width_um": 0.35,
+  "pmos_length_um": 0.28,
+  "case_count": 5,
+  "mid_reproduction_error_pct": 0.0,
+  "sampled_cgg_min_1GHz_fF": 1.7926398641341872,
+  "sampled_cgg_max_1GHz_fF": 2.424797023785541,
+  "sampled_cgg_ratio": 1.352640355879107,
+  "status": "PASS",
+  "results": [
+    {
+      "case": "LOW",
+      "gate_bias_V": 0.0,
+      "drain_bias_V": 1.2,
+      "frequency_points": 41,
+      "cgg_1MHz_fF": 1.792639952013662,
+      "cgg_1GHz_fF": 1.7926398641341872,
+      "cgg_10GHz_fF": 1.7926311641802473,
+      "max_dispersion_pct": 0.0004902174251414453,
+      "g_1GHz_S": 1.854826802566434e-09,
+      "b_1GHz_S": 1.126348845539235e-05,
+      "g_over_b_1GHz": 0.00016467605128839486
+    },
+    {
+      "case": "HIGH",
+      "gate_bias_V": 1.2,
+      "drain_bias_V": 0.0,
+      "frequency_points": 41,
+      "cgg_1MHz_fF": 2.13515295217991,
+      "cgg_1GHz_fF": 2.135150782001056,
+      "cgg_10GHz_fF": 2.13493596212927,
+      "max_dispersion_pct": 0.010162740351625855,
+      "g_1GHz_S": 1.233326605253049e-08,
+      "b_1GHz_S": 1.341554802208206e-05,
+      "g_over_b_1GHz": 0.0009193262945524008
+    },
+    {
+      "case": "MID",
+      "gate_bias_V": 0.6,
+      "drain_bias_V": 0.6,
+      "frequency_points": 41,
+      "cgg_1MHz_fF": 2.1228642548684387,
+      "cgg_1GHz_fF": 2.1228634343389,
+      "cgg_10GHz_fF": 2.122782207358791,
+      "max_dispersion_pct": 0.003864943764530533,
+      "g_1GHz_S": 6.499738572016134e-09,
+      "b_1GHz_S": 1.3338344339787e-05,
+      "g_over_b_1GHz": 0.0004872972541747957
+    },
+    {
+      "case": "MID_OUT_LOW",
+      "gate_bias_V": 0.6,
+      "drain_bias_V": 0.0,
+      "frequency_points": 41,
+      "cgg_1MHz_fF": 2.4247986957770027,
+      "cgg_1GHz_fF": 2.424797023785541,
+      "cgg_10GHz_fF": 2.424631514598841,
+      "max_dispersion_pct": 0.006894641540876268,
+      "g_1GHz_S": 1.028713630252254e-08,
+      "b_1GHz_S": 1.523544903274213e-05,
+      "g_over_b_1GHz": 0.0006752105750486715
+    },
+    {
+      "case": "MID_OUT_HIGH",
+      "gate_bias_V": 0.6,
+      "drain_bias_V": 1.2,
+      "frequency_points": 41,
+      "cgg_1MHz_fF": 2.303862971386732,
+      "cgg_1GHz_fF": 2.3038622434799247,
+      "cgg_10GHz_fF": 2.303790185138762,
+      "max_dispersion_pct": 0.0031593132436242136,
+      "g_1GHz_S": 6.159574867520279e-09,
+      "b_1GHz_S": 1.447559339799889e-05,
+      "g_over_b_1GHz": 0.0004255144986575666
+    }
+  ]
+}

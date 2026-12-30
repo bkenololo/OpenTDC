@@ -1,0 +1,144 @@
+{
+  "experiment": "BL01-E02-B",
+  "process": "TT",
+  "temperature_C": 27,
+  "supply_V": 1.2,
+  "nmos_width_um": 0.35,
+  "nmos_length_um": 0.34,
+  "pmos_width_um": 0.35,
+  "pmos_length_um": 0.28,
+  "transition_duration_ps": 100,
+  "timestep_tolerance_pct": 0.1,
+  "charge_closure_tolerance_pct": 0.1,
+  "status": "PASS",
+  "checks": [
+    {
+      "case": "B01_FIXED_LOW",
+      "relative_differences_pct": {
+        "rise_charge_fC": 0.0021803081988174284,
+        "fall_charge_fC": 0.0036658081271487546,
+        "rise_ceff_fF": 0.0021803081988209833,
+        "fall_ceff_fF": 0.0036658081271487546
+      },
+      "max_difference_pct": 0.0036658081271487546,
+      "fine_charge_closure_pct": 0.018304891507463988,
+      "status": "PASS"
+    },
+    {
+      "case": "B02_FIXED_HIGH",
+      "relative_differences_pct": {
+        "rise_charge_fC": 0.000305775819606144,
+        "fall_charge_fC": 0.006504978637505298,
+        "rise_ceff_fF": 0.00030577581962090564,
+        "fall_ceff_fF": 0.006504978637512675
+      },
+      "max_difference_pct": 0.006504978637512675,
+      "fine_charge_closure_pct": 0.04934541276596847,
+      "status": "PASS"
+    },
+    {
+      "case": "B03_OPPOSING",
+      "relative_differences_pct": {
+        "rise_charge_fC": 0.0030770971067041555,
+        "fall_charge_fC": 0.021859125220722524,
+        "rise_ceff_fF": 0.0030770971067268353,
+        "fall_ceff_fF": 0.02185912522073669
+      },
+      "max_difference_pct": 0.02185912522073669,
+      "fine_charge_closure_pct": 0.03889831920496797,
+      "status": "PASS"
+    }
+  ],
+  "results": [
+    {
+      "case": "B01_FIXED_LOW",
+      "max_timestep_ps": 0.5,
+      "points": 1420,
+      "drain_start_V": 0.0,
+      "drain_end_V": 0.0,
+      "rise_charge_fC": 2.498385897584423,
+      "fall_charge_fC": -2.4988061870160134,
+      "rise_raw_charge_fC": 2.4984003208489862,
+      "fall_raw_charge_fC": -2.4988059907085587,
+      "rise_ceff_fF": 2.0819882479870193,
+      "fall_ceff_fF": 2.082338489180011,
+      "charge_closure_pct": 0.016819609050679318,
+      "peak_abs_dc_gate_current_A": 6.742744269696179e-11
+    },
+    {
+      "case": "B01_FIXED_LOW",
+      "max_timestep_ps": 0.25,
+      "points": 2820,
+      "drain_start_V": 0.0,
+      "drain_end_V": 0.0,
+      "rise_charge_fC": 2.4984403712846808,
+      "fall_charge_fC": -2.498897791814355,
+      "rise_raw_charge_fC": 2.4984547944905398,
+      "fall_raw_charge_fC": -2.4988975955652144,
+      "rise_ceff_fF": 2.082033642737234,
+      "fall_ceff_fF": 2.0824148265119624,
+      "charge_closure_pct": 0.018304891507463988,
+      "peak_abs_dc_gate_current_A": 6.742744269696179e-11
+    },
+    {
+      "case": "B02_FIXED_HIGH",
+      "max_timestep_ps": 0.5,
+      "points": 1420,
+      "drain_start_V": 1.2,
+      "drain_end_V": 1.2,
+      "rise_charge_fC": 2.4067292673128846,
+      "fall_charge_fC": -2.407753467280072,
+      "rise_raw_charge_fC": 2.406735018215606,
+      "fall_raw_charge_fC": -2.407754896894485,
+      "rise_ceff_fF": 2.0056077227607374,
+      "fall_ceff_fF": 2.0064612227333933,
+      "charge_closure_pct": 0.04253757625543461,
+      "peak_abs_dc_gate_current_A": 2.752950516014033e-11
+    },
+    {
+      "case": "B02_FIXED_HIGH",
+      "max_timestep_ps": 0.25,
+      "points": 2820,
+      "drain_start_V": 1.2,
+      "drain_end_V": 1.2,
+      "rise_charge_fC": 2.4067219081392444,
+      "fall_charge_fC": -2.407910101317773,
+      "rise_raw_charge_fC": 2.4067276590219597,
+      "fall_raw_charge_fC": -2.4079115309520094,
+      "rise_ceff_fF": 2.005601590116037,
+      "fall_ceff_fF": 2.0065917510981444,
+      "charge_closure_pct": 0.04934541276596847,
+      "peak_abs_dc_gate_current_A": 2.752950516014033e-11
+    },
+    {
+      "case": "B03_OPPOSING",
+      "max_timestep_ps": 0.5,
+      "points": 1420,
+      "drain_start_V": 1.2,
+      "drain_end_V": 0.0,
+      "rise_charge_fC": 3.132777198316419,
+      "fall_charge_fC": -3.1334076240156956,
+      "rise_raw_charge_fC": 3.132791295345142,
+      "fall_raw_charge_fC": -3.1334086879964556,
+      "rise_ceff_fF": 2.6106476652636825,
+      "fall_ceff_fF": 2.6111730200130796,
+      "charge_closure_pct": 0.020119492096864148,
+      "peak_abs_dc_gate_current_A": 6.743196329071397e-11
+    },
+    {
+      "case": "B03_OPPOSING",
+      "max_timestep_ps": 0.25,
+      "points": 2820,
+      "drain_start_V": 1.2,
+      "drain_end_V": 0.0,
+      "rise_charge_fC": 3.132873599879318,
+      "fall_charge_fC": -3.1340927092655475,
+      "rise_raw_charge_fC": 3.132887696824868,
+      "fall_raw_charge_fC": -3.1340937733284857,
+      "rise_ceff_fF": 2.610727999899432,
+      "fall_ceff_fF": 2.6117439243879566,
+      "charge_closure_pct": 0.03889831920496797,
+      "peak_abs_dc_gate_current_A": 6.743196329071397e-11
+    }
+  ]
+}

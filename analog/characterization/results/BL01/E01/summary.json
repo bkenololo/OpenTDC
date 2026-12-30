@@ -1,0 +1,21 @@
+{
+  "experiment": "BL01-E01",
+  "process": "TT",
+  "temperature_C": 27,
+  "supply_V": 1.2,
+  "nmos_width_um": 0.35,
+  "nmos_length_um": 0.34,
+  "pmos_width_um": 0.35,
+  "pmos_length_um": 0.28,
+  "sweep_points": 121,
+  "nmos_current_half_uA": 87.83253614309265,
+  "pmos_current_half_uA": 32.319925500835865,
+  "nmos_current_full_uA": 99.91944188684452,
+  "pmos_current_full_uA": 35.97545705137881,
+  "nmos_effective_resistance_ohm": 6317.71590130228,
+  "pmos_effective_resistance_ohm": 17294.62444691498,
+  "pmos_to_nmos_resistance_ratio": 2.7374805573878387,
+  "ideal_fall_delay_ps_per_fF": 6.317715901302281,
+  "ideal_rise_delay_ps_per_fF": 17.29462444691498,
+  "approximation": "Ideal input step, constant load capacitance"
+}

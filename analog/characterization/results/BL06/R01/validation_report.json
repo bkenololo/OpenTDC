@@ -1,0 +1,8 @@
+{
+  "experiment": "BL06 structural validation",
+  "expected_configurations": 24,
+  "passed": 24,
+  "failed": 0,
+  "failures": [],
+  "status": "PASS"
+}

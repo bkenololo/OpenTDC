@@ -1,0 +1,21 @@
+{
+  "experiment": "BL06 structural validation",
+  "expected_configurations": 24,
+  "passed": 21,
+  "failed": 3,
+  "failures": [
+    {
+      "source": "results/BL05/A/SS/RO_B/step_0.25ps/summary.json",
+      "error": "AssertionError((2526.030676552121, 2526.030629080984))"
+    },
+    {
+      "source": "results/BL05/A/SF/RO_B/step_0.25ps/summary.json",
+      "error": "AssertionError((2192.085978846849, 2192.0842325544945))"
+    },
+    {
+      "source": "results/BL05/A/FS/RO_B/step_0.25ps/summary.json",
+      "error": "AssertionError((2250.9181144706686, 2250.918391144054))"
+    }
+  ],
+  "status": "FAIL"
+}

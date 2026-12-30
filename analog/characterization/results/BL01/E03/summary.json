@@ -1,0 +1,142 @@
+{
+  "experiment": "BL01-E03",
+  "input_transition_ps": 20,
+  "numerical_tolerance_pct": 0.1,
+  "numerical_status": "PASS",
+  "checks": [
+    {
+      "load_index": 0,
+      "relative_differences_pct": {
+        "tphl_ps": 0.0020877109948795455,
+        "tplh_ps": 0.04236571842904945,
+        "fall_time_ps": 0.01781222930719406,
+        "rise_time_ps": 0.02325694005927337
+      },
+      "max_difference_pct": 0.04236571842904945
+    },
+    {
+      "load_index": 1,
+      "relative_differences_pct": {
+        "tphl_ps": 0.0036526659069642743,
+        "tplh_ps": 0.0004948775989947163,
+        "fall_time_ps": 0.01037345650149933,
+        "rise_time_ps": 0.0023408214871634097
+      },
+      "max_difference_pct": 0.01037345650149933
+    },
+    {
+      "load_index": 2,
+      "relative_differences_pct": {
+        "tphl_ps": 0.0023668871012179566,
+        "tplh_ps": 0.0002897824110149447,
+        "fall_time_ps": 0.0029038195680437633,
+        "rise_time_ps": 0.0011749638202913871
+      },
+      "max_difference_pct": 0.0029038195680437633
+    }
+  ],
+  "incremental_delay_slopes": [
+    {
+      "from_load": 0,
+      "to_load": 1,
+      "fall_slope_ps_per_fF": 7.07560094739674,
+      "rise_slope_ps_per_fF": 21.167562038829185,
+      "fall_model_difference_pct": 11.993914074353352,
+      "rise_model_difference_pct": 22.390675522471316
+    },
+    {
+      "from_load": 1,
+      "to_load": 2,
+      "fall_slope_ps_per_fF": 6.43117285088776,
+      "rise_slope_ps_per_fF": 18.127780860334553,
+      "fall_model_difference_pct": 1.7937875544880244,
+      "rise_model_difference_pct": 4.814684900878219
+    }
+  ],
+  "results": [
+    {
+      "load_index": 0,
+      "external_cap_fF": 0.0,
+      "max_timestep_ps": 0.5,
+      "points": 8020,
+      "tphl_ps": 16.702081360897928,
+      "tplh_ps": 31.849649473614456,
+      "mean_delay_ps": 24.275865417256192,
+      "fall_time_ps": 10.697703497834825,
+      "rise_time_ps": 27.35683370670545,
+      "vout_min_V": -0.4641420602058047,
+      "vout_max_V": 1.619180752296275,
+      "supply_energy_4ns_fJ": 1.4677153051272747
+    },
+    {
+      "load_index": 0,
+      "external_cap_fF": 0.0,
+      "max_timestep_ps": 0.25,
+      "points": 16020,
+      "tphl_ps": 16.701732676988495,
+      "tplh_ps": 31.863148525401357,
+      "mean_delay_ps": 24.282440601194928,
+      "fall_time_ps": 10.695798337708677,
+      "rise_time_ps": 27.35047282363493,
+      "vout_min_V": -0.4646749434002281,
+      "vout_max_V": 1.619266764645302,
+      "supply_energy_4ns_fJ": 1.4676624342684914
+    },
+    {
+      "load_index": 1,
+      "external_cap_fF": 2.6112359621436942,
+      "max_timestep_ps": 0.5,
+      "points": 8020,
+      "tphl_ps": 35.176511397235686,
+      "tplh_ps": 87.13707897185006,
+      "mean_delay_ps": 61.15679518454287,
+      "fall_time_ps": 44.120263898553894,
+      "rise_time_ps": 119.7368392150989,
+      "vout_min_V": -0.2256773409487391,
+      "vout_max_V": 1.366439379472635,
+      "supply_energy_4ns_fJ": 5.88027553233967
+    },
+    {
+      "load_index": 1,
+      "external_cap_fF": 2.6112359621436942,
+      "max_timestep_ps": 0.25,
+      "points": 16020,
+      "tphl_ps": 35.177796324608856,
+      "tplh_ps": 87.13664775209982,
+      "mean_delay_ps": 61.157222038354334,
+      "fall_time_ps": 44.11568757689277,
+      "rise_time_ps": 119.73403645504611,
+      "vout_min_V": -0.2256883464577958,
+      "vout_max_V": 1.36649177890372,
+      "supply_energy_4ns_fJ": 5.879702683735778
+    },
+    {
+      "load_index": 2,
+      "external_cap_fF": 5.2224719242873885,
+      "max_timestep_ps": 0.5,
+      "points": 8020,
+      "tphl_ps": 51.9698760542013,
+      "tplh_ps": 134.472171370636,
+      "mean_delay_ps": 93.22102371241866,
+      "fall_time_ps": 77.56094129838792,
+      "rise_time_ps": 212.12634643390427,
+      "vout_min_V": -0.1389947027918899,
+      "vout_max_V": 1.299586594704097,
+      "supply_energy_4ns_fJ": 9.761191419139116
+    },
+    {
+      "load_index": 2,
+      "external_cap_fF": 5.2224719242873885,
+      "max_timestep_ps": 0.25,
+      "points": 16020,
+      "tphl_ps": 51.97110615160916,
+      "tplh_ps": 134.47256104846556,
+      "mean_delay_ps": 93.22183360003737,
+      "fall_time_ps": 77.55868913399613,
+      "rise_time_ps": 212.12385405536492,
+      "vout_min_V": -0.1390064031057715,
+      "vout_max_V": 1.299603368741399,
+      "supply_energy_4ns_fJ": 9.76064254034721
+    }
+  ]
+}
